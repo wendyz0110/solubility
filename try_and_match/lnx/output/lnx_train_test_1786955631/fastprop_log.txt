@@ -1,0 +1,140 @@
+[08/17/2026 04:33:52 PM __main__] INFO: [LNX-1] target=ln(mole_fraction), rows 74595 -> 74595, ln x range [-19.93, -0.05]
+[08/17/2026 04:33:53 PM __main__] INFO: [data] 74595 行, 1004 溶质
+[08/17/2026 04:33:53 PM __main__] INFO: ===== Replicate 1/4 (seed=3511) =====
+[08/17/2026 04:33:53 PM __main__] INFO: train 52414(70%) val 6224(8%) test 15957(21%)
+[08/17/2026 04:33:53 PM __main__] INFO: [EVAL-2] split 已存: split_replicate0_seed3511.json  (train 722溶质/52414行, val 81溶质/6224行, test 201溶质/15957行)
+[08/17/2026 04:33:57 PM __main__] WARNING: Masking 562 of 74595 gradients!
+[08/17/2026 04:46:31 PM fastprop.model] INFO: Elapsed time during training: 0:12:33.714930
+[08/17/2026 04:46:31 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1786955631/checkpoints/repetition-1-epoch=15-val_loss=0.00.ckpt
+[08/17/2026 04:46:48 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.647072
+validation_logS_scaled_loss                               0.526777
+validation_dlogSdT_scaled_loss                            0.120295
+validation_logS_within_0_7_percentage                     0.331138
+validation_logS_within_1_0_percentage                     0.447943
+validation_root_mean_squared_error_loss                   1.778717
+validation_mean_absolute_error_score                      1.344727
+validation_weighted_mean_absolute_percentage_error_score  0.279855
+validation_r2_score                                       0.502432
+[08/17/2026 04:46:48 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.747387
+test_logS_scaled_loss                               0.638470
+test_dlogSdT_scaled_loss                            0.108917
+test_logS_within_0_7_percentage                     0.322930
+test_logS_within_1_0_percentage                     0.448706
+test_root_mean_squared_error_loss                   1.961586
+test_mean_absolute_error_score                      1.475083
+test_weighted_mean_absolute_percentage_error_score  0.292131
+test_r2_score                                       0.415509
+[08/17/2026 04:46:48 PM __main__] INFO: [EVAL] replicate 0 test metrics: {'test_mse_scaled_loss': 0.7473874092102051, 'test_logS_scaled_loss': 0.6384699940681458, 'test_dlogSdT_scaled_loss': 0.10891737043857574, 'test_logS_within_0_7_percentage': 0.32293036580085754, 'test_logS_within_1_0_percentage': 0.44870591163635254, 'test_root_mean_squared_error_loss': 1.9615862369537354, 'test_mean_absolute_error_score': 1.4750834703445435, 'test_weighted_mean_absolute_percentage_error_score': 0.29213079810142517, 'test_r2_score': 0.41550949215888977}
+[08/17/2026 04:46:48 PM __main__] INFO: [EVAL-2] checkpoint 已复制: checkpoint_replicate0_seed3511.ckpt  (源 repetition-1-epoch=15-val_loss=0.00.ckpt)
+[08/17/2026 04:46:50 PM __main__] WARNING: [CHECK] 预测 RMSE 1.9840 与 train_and_test test RMSE 1.9616 不符(>0.01)!可能 in-memory 权重不是 best;考虑改用 load_from_checkpoint(best_ckpt) 再预测。
+[08/17/2026 04:46:50 PM __main__] INFO: ===== Replicate 2/4 (seed=3512) =====
+[08/17/2026 04:46:50 PM __main__] INFO: train 53972(72%) val 5810(8%) test 14813(20%)
+[08/17/2026 04:46:50 PM __main__] INFO: [EVAL-2] split 已存: split_replicate1_seed3512.json  (train 722溶质/53972行, val 81溶质/5810行, test 201溶质/14813行)
+[08/17/2026 04:46:53 PM __main__] WARNING: Masking 557 of 74595 gradients!
+[08/17/2026 04:59:40 PM fastprop.model] INFO: Elapsed time during training: 0:12:45.517458
+[08/17/2026 04:59:40 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1786955631/checkpoints/repetition-2-epoch=18-val_loss=0.00.ckpt
+[08/17/2026 04:59:56 PM fastprop.model] INFO: Displaying validation results for repetition 2:
+                                                             value
+validation_mse_scaled_loss                                0.529971
+validation_logS_scaled_loss                               0.439716
+validation_dlogSdT_scaled_loss                            0.090255
+validation_logS_within_0_7_percentage                     0.327022
+validation_logS_within_1_0_percentage                     0.448021
+validation_root_mean_squared_error_loss                   1.654674
+validation_mean_absolute_error_score                      1.310929
+validation_weighted_mean_absolute_percentage_error_score  0.302628
+validation_r2_score                                       0.495502
+[08/17/2026 04:59:56 PM fastprop.model] INFO: Displaying validation results for repetition 2:
+                                                       value
+test_mse_scaled_loss                                0.798834
+test_logS_scaled_loss                               0.681519
+test_dlogSdT_scaled_loss                            0.117315
+test_logS_within_0_7_percentage                     0.358941
+test_logS_within_1_0_percentage                     0.468305
+test_root_mean_squared_error_loss                   2.060040
+test_mean_absolute_error_score                      1.494996
+test_weighted_mean_absolute_percentage_error_score  0.291654
+test_r2_score                                       0.312302
+[08/17/2026 04:59:56 PM __main__] INFO: [EVAL] replicate 1 test metrics: {'test_mse_scaled_loss': 0.7988336682319641, 'test_logS_scaled_loss': 0.6815187335014343, 'test_dlogSdT_scaled_loss': 0.11731493473052979, 'test_logS_within_0_7_percentage': 0.3589414656162262, 'test_logS_within_1_0_percentage': 0.4683048725128174, 'test_root_mean_squared_error_loss': 2.0600404739379883, 'test_mean_absolute_error_score': 1.4949957132339478, 'test_weighted_mean_absolute_percentage_error_score': 0.29165393114089966, 'test_r2_score': 0.3123018145561218}
+[08/17/2026 04:59:56 PM __main__] INFO: [EVAL-2] checkpoint 已复制: checkpoint_replicate1_seed3512.ckpt  (源 repetition-2-epoch=18-val_loss=0.00.ckpt)
+[08/17/2026 04:59:58 PM __main__] INFO: [CHECK] 预测 RMSE 2.0596 与 test RMSE 吻合 ✓
+[08/17/2026 04:59:58 PM __main__] INFO: ===== Replicate 3/4 (seed=3513) =====
+[08/17/2026 04:59:58 PM __main__] INFO: train 54292(73%) val 5147(7%) test 15156(20%)
+[08/17/2026 04:59:58 PM __main__] INFO: [EVAL-2] split 已存: split_replicate2_seed3513.json  (train 722溶质/54292行, val 81溶质/5147行, test 201溶质/15156行)
+[08/17/2026 05:00:03 PM __main__] WARNING: Masking 550 of 74595 gradients!
+[08/17/2026 05:30:59 PM fastprop.model] INFO: Elapsed time during training: 0:30:54.782179
+[08/17/2026 05:30:59 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1786955631/checkpoints/repetition-3-epoch=86-val_loss=0.00.ckpt
+[08/17/2026 05:31:15 PM fastprop.model] INFO: Displaying validation results for repetition 3:
+                                                             value
+validation_mse_scaled_loss                                0.719892
+validation_logS_scaled_loss                               0.581992
+validation_dlogSdT_scaled_loss                            0.137899
+validation_logS_within_0_7_percentage                     0.326598
+validation_logS_within_1_0_percentage                     0.452885
+validation_root_mean_squared_error_loss                   1.910054
+validation_mean_absolute_error_score                      1.450339
+validation_weighted_mean_absolute_percentage_error_score  0.278023
+validation_r2_score                                       0.432395
+[08/17/2026 05:31:15 PM fastprop.model] INFO: Displaying validation results for repetition 3:
+                                                       value
+test_mse_scaled_loss                                0.661626
+test_logS_scaled_loss                               0.549903
+test_dlogSdT_scaled_loss                            0.111722
+test_logS_within_0_7_percentage                     0.368765
+test_logS_within_1_0_percentage                     0.484759
+test_root_mean_squared_error_loss                   1.857254
+test_mean_absolute_error_score                      1.378566
+test_weighted_mean_absolute_percentage_error_score  0.293169
+test_r2_score                                       0.392534
+[08/17/2026 05:31:15 PM __main__] INFO: [EVAL] replicate 2 test metrics: {'test_mse_scaled_loss': 0.6616257429122925, 'test_logS_scaled_loss': 0.5499032139778137, 'test_dlogSdT_scaled_loss': 0.11172249168157578, 'test_logS_within_0_7_percentage': 0.36876484751701355, 'test_logS_within_1_0_percentage': 0.48475852608680725, 'test_root_mean_squared_error_loss': 1.8572536706924438, 'test_mean_absolute_error_score': 1.3785661458969116, 'test_weighted_mean_absolute_percentage_error_score': 0.29316890239715576, 'test_r2_score': 0.3925342261791229}
+[08/17/2026 05:31:15 PM __main__] INFO: [EVAL-2] checkpoint 已复制: checkpoint_replicate2_seed3513.ckpt  (源 repetition-3-epoch=86-val_loss=0.00.ckpt)
+[08/17/2026 05:31:17 PM __main__] WARNING: [CHECK] 预测 RMSE 1.8742 与 train_and_test test RMSE 1.8573 不符(>0.01)!可能 in-memory 权重不是 best;考虑改用 load_from_checkpoint(best_ckpt) 再预测。
+[08/17/2026 05:31:17 PM __main__] INFO: ===== Replicate 4/4 (seed=3514) =====
+[08/17/2026 05:31:17 PM __main__] INFO: train 52132(70%) val 6385(9%) test 16078(22%)
+[08/17/2026 05:31:17 PM __main__] INFO: [EVAL-2] split 已存: split_replicate3_seed3514.json  (train 722溶质/52132行, val 81溶质/6385行, test 201溶质/16078行)
+[08/17/2026 05:31:21 PM __main__] WARNING: Masking 538 of 74595 gradients!
+[08/17/2026 05:46:20 PM fastprop.model] INFO: Elapsed time during training: 0:14:57.975849
+[08/17/2026 05:46:20 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1786955631/checkpoints/repetition-4-epoch=27-val_loss=0.00.ckpt
+[08/17/2026 05:46:35 PM fastprop.model] INFO: Displaying validation results for repetition 4:
+                                                             value
+validation_mse_scaled_loss                                0.845319
+validation_logS_scaled_loss                               0.701684
+validation_dlogSdT_scaled_loss                            0.143635
+validation_logS_within_0_7_percentage                     0.313234
+validation_logS_within_1_0_percentage                     0.436648
+validation_root_mean_squared_error_loss                   2.110051
+validation_mean_absolute_error_score                      1.596112
+validation_weighted_mean_absolute_percentage_error_score  0.328373
+validation_r2_score                                       0.281494
+[08/17/2026 05:46:35 PM fastprop.model] INFO: Displaying validation results for repetition 4:
+                                                       value
+test_mse_scaled_loss                                0.662630
+test_logS_scaled_loss                               0.555412
+test_dlogSdT_scaled_loss                            0.107217
+test_logS_within_0_7_percentage                     0.368765
+test_logS_within_1_0_percentage                     0.482336
+test_root_mean_squared_error_loss                   1.866723
+test_mean_absolute_error_score                      1.398046
+test_weighted_mean_absolute_percentage_error_score  0.289718
+test_r2_score                                       0.395426
+[08/17/2026 05:46:35 PM __main__] INFO: [EVAL] replicate 3 test metrics: {'test_mse_scaled_loss': 0.6626295447349548, 'test_logS_scaled_loss': 0.5554123520851135, 'test_dlogSdT_scaled_loss': 0.10721715539693832, 'test_logS_within_0_7_percentage': 0.3687647581100464, 'test_logS_within_1_0_percentage': 0.4823361039161682, 'test_root_mean_squared_error_loss': 1.8667231798171997, 'test_mean_absolute_error_score': 1.3980463743209839, 'test_weighted_mean_absolute_percentage_error_score': 0.28971806168556213, 'test_r2_score': 0.3954259157180786}
+[08/17/2026 05:46:35 PM __main__] INFO: [EVAL-2] checkpoint 已复制: checkpoint_replicate3_seed3514.ckpt  (源 repetition-4-epoch=27-val_loss=0.00.ckpt)
+[08/17/2026 05:46:37 PM __main__] WARNING: [CHECK] 预测 RMSE 1.8886 与 train_and_test test RMSE 1.8667 不符(>0.01)!可能 in-memory 权重不是 best;考虑改用 load_from_checkpoint(best_ckpt) 再预测。
+[08/17/2026 05:46:37 PM __main__] INFO: Test metrics summary (4 replicates):
+                                            metric         mean        std
+                                       n_test_rows 15501.000000 614.609361
+                                    n_test_solutes   201.000000   0.000000
+                              test_mse_scaled_loss     0.717619   0.067432
+                             test_logS_scaled_loss     0.606326   0.064454
+                          test_dlogSdT_scaled_loss     0.111293   0.004424
+                   test_logS_within_0_7_percentage     0.354850   0.021778
+                   test_logS_within_1_0_percentage     0.471026   0.016554
+                 test_root_mean_squared_error_loss     1.936401   0.094939
+                    test_mean_absolute_error_score     1.436673   0.056995
+test_weighted_mean_absolute_percentage_error_score     0.291668   0.001446
+                                     test_r2_score     0.378943   0.045587
+[08/17/2026 05:46:37 PM __main__] INFO: [done] 全部产物在 ../output/lnx_1786955631

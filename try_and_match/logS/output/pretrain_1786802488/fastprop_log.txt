@@ -1,0 +1,41 @@
+[08/15/2026 10:01:28 PM __main__] INFO: [pretrain] Loaded 49349 virtual rows, 646 solutes, 68 solvents.
+[08/15/2026 10:01:30 PM __main__] INFO: [grad] 分组键=['solvent_smiles', 'solute_smiles'] | 曲线数 5257（单点 64）
+[08/15/2026 10:01:30 PM __main__] INFO: [grad] mask=none (仅单点组=NaN) | NaN 64/49349 (0.1%) | 负梯度 0
+[08/15/2026 10:01:51 PM __main__] INFO: [best-ckpt] epoch 0 新最低 train loss 0.7840 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:02:06 PM __main__] INFO: [best-ckpt] epoch 1 新最低 train loss 0.3738 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:02:21 PM __main__] INFO: [best-ckpt] epoch 2 新最低 train loss 0.3347 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:02:35 PM __main__] INFO: [best-ckpt] epoch 3 新最低 train loss 0.3102 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:02:50 PM __main__] INFO: [best-ckpt] epoch 4 新最低 train loss 0.2908 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:03:04 PM __main__] INFO: [best-ckpt] epoch 5 新最低 train loss 0.2779 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:03:18 PM __main__] INFO: [best-ckpt] epoch 6 新最低 train loss 0.2586 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:03:33 PM __main__] INFO: [best-ckpt] epoch 7 新最低 train loss 0.2473 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:03:47 PM __main__] INFO: [best-ckpt] epoch 8 新最低 train loss 0.2365 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:04:02 PM __main__] INFO: [best-ckpt] epoch 9 新最低 train loss 0.2313 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:04:16 PM __main__] INFO: [best-ckpt] epoch 10 新最低 train loss 0.2177 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:04:30 PM __main__] INFO: [best-ckpt] epoch 11 新最低 train loss 0.2091 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:04:45 PM __main__] INFO: [best-ckpt] epoch 12 新最低 train loss 0.2051 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:04:59 PM __main__] INFO: [best-ckpt] epoch 13 新最低 train loss 0.1951 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:05:13 PM __main__] INFO: [best-ckpt] epoch 14 新最低 train loss 0.1922 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:05:42 PM __main__] INFO: [best-ckpt] epoch 16 新最低 train loss 0.1833 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:05:56 PM __main__] INFO: [best-ckpt] epoch 17 新最低 train loss 0.1771 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:06:10 PM __main__] INFO: [best-ckpt] epoch 18 新最低 train loss 0.1718 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:06:53 PM __main__] INFO: [best-ckpt] epoch 21 新最低 train loss 0.1696 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:07:08 PM __main__] INFO: [best-ckpt] epoch 22 新最低 train loss 0.1633 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:07:22 PM __main__] INFO: [best-ckpt] epoch 23 新最低 train loss 0.1579 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:08:05 PM __main__] INFO: [best-ckpt] epoch 26 新最低 train loss 0.1557 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:08:20 PM __main__] INFO: [best-ckpt] epoch 27 新最低 train loss 0.1545 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:08:48 PM __main__] INFO: [best-ckpt] epoch 29 新最低 train loss 0.1530 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:09:03 PM __main__] INFO: [best-ckpt] epoch 30 新最低 train loss 0.1483 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:09:47 PM __main__] INFO: [best-ckpt] epoch 33 新最低 train loss 0.1434 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:10:01 PM __main__] INFO: [best-ckpt] epoch 34 新最低 train loss 0.1377 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:10:44 PM __main__] INFO: [best-ckpt] epoch 37 新最低 train loss 0.1367 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:10:58 PM __main__] INFO: [best-ckpt] epoch 38 新最低 train loss 0.1355 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:11:26 PM __main__] INFO: [best-ckpt] epoch 40 新最低 train loss 0.1349 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:12:09 PM __main__] INFO: [best-ckpt] epoch 43 新最低 train loss 0.1317 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:12:24 PM __main__] INFO: [best-ckpt] epoch 44 新最低 train loss 0.1257 -> output/pretrain_1786802488/pretrain_best.ckpt
+[08/15/2026 10:13:35 PM __main__] INFO: [pretrain] 训练用时 0:12:04.251281
+[08/15/2026 10:13:35 PM __main__] INFO: [plot] loss 曲线已保存 -> pretrain_loss_curve.png
+[08/15/2026 10:13:35 PM __main__] INFO: [plot] loss 曲线已保存 -> output/pretrain_1786802488/pretrain_loss_curve.png
+[08/15/2026 10:13:36 PM __main__] INFO: [pretrain] 末尾 checkpoint -> output/pretrain_1786802488/pretrain.ckpt
+[08/15/2026 10:13:36 PM __main__] INFO: [pretrain] 最低-loss checkpoint (epoch 44, loss 0.1257) -> output/pretrain_1786802488/pretrain_best.ckpt  ← finetune 用这个
+[08/15/2026 10:13:36 PM __main__] INFO: [pretrain] 元信息已保存 -> output/pretrain_1786802488/pretrain_meta.json

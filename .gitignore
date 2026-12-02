@@ -1,0 +1,29 @@
+# ---- 模型权重（全部排除）----
+*.ckpt
+*.pt
+*.pth
+**/checkpoints/
+
+# ---- 大数据文件 ----
+virtual_data_expansion_998/virtual_output/virtual_solubility_results.parquet
+virtual_data_expansion_998/sle_pairs.csv
+try_and_match/data/bigsoldb_raw.parquet
+
+# ---- 训练日志 ----
+lightning_logs/
+wandb/
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# ---- 系统 ----
+.DS_Store
+
+# ---- 数据（单独分享）----
+*.parquet
+**/pretrain_input/

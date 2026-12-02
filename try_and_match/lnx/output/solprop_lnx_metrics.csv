@@ -1,0 +1,2 @@
+dataset,unit,n,rmse,mae,pearson_r,within_0.7,within_1.0,paper_rmse_log10,paper_rmse_ln_approx,paper_within_1.0,rmse_minus_ln_anchor
+SolProp,ln(mole_fraction),4360,1.9393,1.5272,0.617,0.3138,0.4255,0.83,1.9111,0.781,0.0282

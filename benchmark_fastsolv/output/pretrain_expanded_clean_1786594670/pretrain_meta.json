@@ -1,0 +1,26 @@
+{
+  "pretrain_fpath": "../../data/virtual_fastprop_expanded_clean.parquet",
+  "n_rows": 78083,
+  "n_solutes": 890,
+  "n_solvents": 179,
+  "max_epochs": 40,
+  "use_gradient_loss": true,
+  "gradient_group_keys": [
+    "solvent_smiles",
+    "solute_smiles"
+  ],
+  "grad_mask_mode": "none",
+  "grad_mask_quantile": null,
+  "random_seed": 3511,
+  "model_hparams": {
+    "num_features_solute": 1361,
+    "num_features_solvent": 1189,
+    "learning_rate": 0.0001,
+    "input_activation": "clamp3",
+    "activation_fxn": "leakyrelu",
+    "hidden_size": 3000,
+    "num_layers": 2
+  },
+  "scaler_note": "ckpt 内 scaler buffer 为【虚拟数据】统计量；finetune 须用真实数据重算并覆盖。",
+  "ckpt_path": "../output/pretrain_1786594670/pretrain.ckpt"
+}

@@ -1,0 +1,19 @@
+# pretrain.py 依赖（Linux + NVIDIA A800 GPU）
+#
+# torch: 优先用平台预装的 CUDA 版本，别覆盖。
+#   验证: python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+#   输出 True 即就绪，跳过 torch 安装。
+# fastprop: PyPI 包，pip 直接装；会自动带 mordredcommunity/lightning/torch 等依赖。
+# 安装: pip install -r requirements.txt
+
+fastprop==1.2.2
+pytorch-lightning==2.6.5
+torchmetrics==1.9.0
+numpy==2.4.6
+pandas==2.4.0
+scipy==1.17.1
+scikit-learn==1.9.0
+rdkit==2026.3.4
+mordredcommunity==2.0.7
+pyarrow==25.0.0
+matplotlib==3.11.0

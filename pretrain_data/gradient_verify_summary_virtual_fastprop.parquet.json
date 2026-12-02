@@ -1,0 +1,23 @@
+{
+  "run_label": "virtual_fastprop.parquet",
+  "parquet": "../data/virtual_fastprop.parquet",
+  "n_rows": 70631,
+  "n_solutes": 890,
+  "n_solvents": 179,
+  "n_pairs": 7698,
+  "med_points_per_pair": 9.0,
+  "pct_single_point": 4.169914263445051,
+  "med_spacing_K": 5.0,
+  "pct_pairs_within_target": 11.665367627955312,
+  "n_curves": 7698,
+  "n_singleton_curves": 321,
+  "phys_grad_median": 0.03227203456201512,
+  "phys_grad_pct_negative": 0.0,
+  "phys_grad_p999": 0.1297090905612859,
+  "extreme_endpoint_frac": 0.323943661971831,
+  "pct_negative": 0.0,
+  "T_std": 15.745330060717713,
+  "logS_std": 2.1739431917917664,
+  "scale_factor": 7.242751383830041,
+  "scaled_grad_p999": 0.9394506951580893
+}

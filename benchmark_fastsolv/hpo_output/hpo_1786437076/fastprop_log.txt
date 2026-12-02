@@ -1,0 +1,807 @@
+[08/11/2026 04:31:17 PM __main__] INFO: HPO data: 9636 rows, 120 solutes, USE_GRADIENT_LOSS=True (scale_factor=10 fixed in classes.py)
+[08/11/2026 04:31:17 PM __main__] INFO: fold 0: train=5800 val=624 holdout=3212 (holdout solutes=40)
+[08/11/2026 04:31:17 PM __main__] INFO: fold 1: train=5585 val=839 holdout=3212 (holdout solutes=40)
+[08/11/2026 04:31:17 PM __main__] INFO: fold 2: train=5722 val=702 holdout=3212 (holdout solutes=40)
+[08/11/2026 04:31:17 PM __main__] INFO: [folds] wrote ../hpo_output/hpo_1786437076/hpo_folds_seed3511.json
+[08/11/2026 04:31:17 PM __main__] INFO: total configs in grid: 18
+[08/11/2026 04:31:17 PM __main__] INFO: ===== COARSE prefilter on fold 0 (18 configs) =====
+[08/11/2026 04:31:17 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:32:47 PM fastprop.model] INFO: Elapsed time during training: 0:01:29.313987
+[08/11/2026 04:32:47 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h2000_L2/checkpoints/repetition-1-epoch=39-val_loss=0.00.ckpt
+[08/11/2026 04:33:01 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.164191
+validation_logS_scaled_loss                               0.971316
+validation_dlogSdT_scaled_loss                            0.192875
+validation_logS_within_0_7_percentage                     0.173077
+validation_logS_within_1_0_percentage                     0.272436
+validation_root_mean_squared_error_loss                   2.637439
+validation_mean_absolute_error_score                      2.183037
+validation_weighted_mean_absolute_percentage_error_score  0.577480
+validation_r2_score                                      -1.772870
+[08/11/2026 04:33:01 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.015330
+test_logS_scaled_loss                               0.846862
+test_dlogSdT_scaled_loss                            0.168468
+test_logS_within_0_7_percentage                     0.261208
+test_logS_within_1_0_percentage                     0.367372
+test_root_mean_squared_error_loss                   2.462682
+test_mean_absolute_error_score                      1.772045
+test_weighted_mean_absolute_percentage_error_score  0.351817
+test_r2_score                                       0.327984
+[08/11/2026 04:33:01 PM __main__] INFO:   coarse [lr3e-05_h2000_L2] fold0 RMSE=2.4627
+[08/11/2026 04:33:01 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:34:20 PM fastprop.model] INFO: Elapsed time during training: 0:01:19.219807
+[08/11/2026 04:34:20 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h2000_L3/checkpoints/repetition-1-epoch=39-val_loss=0.00.ckpt
+[08/11/2026 04:34:33 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.210166
+validation_logS_scaled_loss                               1.010687
+validation_dlogSdT_scaled_loss                            0.199479
+validation_logS_within_0_7_percentage                     0.125000
+validation_logS_within_1_0_percentage                     0.262821
+validation_root_mean_squared_error_loss                   2.690360
+validation_mean_absolute_error_score                      2.258333
+validation_weighted_mean_absolute_percentage_error_score  0.597399
+validation_r2_score                                      -1.885265
+[08/11/2026 04:34:33 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.086334
+test_logS_scaled_loss                               0.916211
+test_dlogSdT_scaled_loss                            0.170122
+test_logS_within_0_7_percentage                     0.279577
+test_logS_within_1_0_percentage                     0.363325
+test_root_mean_squared_error_loss                   2.561532
+test_mean_absolute_error_score                      1.823566
+test_weighted_mean_absolute_percentage_error_score  0.362045
+test_r2_score                                       0.272953
+[08/11/2026 04:34:33 PM __main__] INFO:   coarse [lr3e-05_h2000_L3] fold0 RMSE=2.5615
+[08/11/2026 04:34:33 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:36:06 PM fastprop.model] INFO: Elapsed time during training: 0:01:33.102057
+[08/11/2026 04:36:06 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h3000_L2/checkpoints/repetition-1-epoch=36-val_loss=0.00.ckpt
+[08/11/2026 04:36:19 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.128972
+validation_logS_scaled_loss                               0.931644
+validation_dlogSdT_scaled_loss                            0.197328
+validation_logS_within_0_7_percentage                     0.169872
+validation_logS_within_1_0_percentage                     0.306090
+validation_root_mean_squared_error_loss                   2.583015
+validation_mean_absolute_error_score                      2.128293
+validation_weighted_mean_absolute_percentage_error_score  0.562999
+validation_r2_score                                      -1.659615
+[08/11/2026 04:36:19 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.056976
+test_logS_scaled_loss                               0.891096
+test_dlogSdT_scaled_loss                            0.165880
+test_logS_within_0_7_percentage                     0.271793
+test_logS_within_1_0_percentage                     0.380448
+test_root_mean_squared_error_loss                   2.526180
+test_mean_absolute_error_score                      1.803204
+test_weighted_mean_absolute_percentage_error_score  0.358003
+test_r2_score                                       0.292883
+[08/11/2026 04:36:19 PM __main__] INFO:   coarse [lr3e-05_h3000_L2] fold0 RMSE=2.5262
+[08/11/2026 04:36:20 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:37:42 PM fastprop.model] INFO: Elapsed time during training: 0:01:22.279191
+[08/11/2026 04:37:42 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h3000_L3/checkpoints/repetition-1-epoch=12-val_loss=0.00.ckpt
+[08/11/2026 04:37:57 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.152339
+validation_logS_scaled_loss                               0.947497
+validation_dlogSdT_scaled_loss                            0.204842
+validation_logS_within_0_7_percentage                     0.165064
+validation_logS_within_1_0_percentage                     0.262821
+validation_root_mean_squared_error_loss                   2.604899
+validation_mean_absolute_error_score                      2.151277
+validation_weighted_mean_absolute_percentage_error_score  0.569079
+validation_r2_score                                      -1.704871
+[08/11/2026 04:37:57 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.044168
+test_logS_scaled_loss                               0.879302
+test_dlogSdT_scaled_loss                            0.164865
+test_logS_within_0_7_percentage                     0.290785
+test_logS_within_1_0_percentage                     0.390100
+test_root_mean_squared_error_loss                   2.509407
+test_mean_absolute_error_score                      1.765585
+test_weighted_mean_absolute_percentage_error_score  0.350534
+test_r2_score                                       0.302242
+[08/11/2026 04:37:57 PM __main__] INFO:   coarse [lr3e-05_h3000_L3] fold0 RMSE=2.5094
+[08/11/2026 04:37:57 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:39:16 PM fastprop.model] INFO: Elapsed time during training: 0:01:18.398294
+[08/11/2026 04:39:16 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h3400_L2/checkpoints/repetition-1-epoch=17-val_loss=0.00.ckpt
+[08/11/2026 04:39:30 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.157624
+validation_logS_scaled_loss                               0.958827
+validation_dlogSdT_scaled_loss                            0.198797
+validation_logS_within_0_7_percentage                     0.163462
+validation_logS_within_1_0_percentage                     0.251603
+validation_root_mean_squared_error_loss                   2.620427
+validation_mean_absolute_error_score                      2.183376
+validation_weighted_mean_absolute_percentage_error_score  0.577570
+validation_r2_score                                      -1.737215
+[08/11/2026 04:39:30 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.053862
+test_logS_scaled_loss                               0.884521
+test_dlogSdT_scaled_loss                            0.169341
+test_logS_within_0_7_percentage                     0.282690
+test_logS_within_1_0_percentage                     0.370797
+test_root_mean_squared_error_loss                   2.516842
+test_mean_absolute_error_score                      1.803414
+test_weighted_mean_absolute_percentage_error_score  0.358045
+test_r2_score                                       0.298100
+[08/11/2026 04:39:30 PM __main__] INFO:   coarse [lr3e-05_h3400_L2] fold0 RMSE=2.5168
+[08/11/2026 04:39:30 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:41:42 PM fastprop.model] INFO: Elapsed time during training: 0:02:10.993345
+[08/11/2026 04:41:42 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr3e-05_h3400_L3/checkpoints/repetition-1-epoch=25-val_loss=0.00.ckpt
+[08/11/2026 04:41:56 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.152759
+validation_logS_scaled_loss                               0.942102
+validation_dlogSdT_scaled_loss                            0.210657
+validation_logS_within_0_7_percentage                     0.150641
+validation_logS_within_1_0_percentage                     0.254808
+validation_root_mean_squared_error_loss                   2.597473
+validation_mean_absolute_error_score                      2.180820
+validation_weighted_mean_absolute_percentage_error_score  0.576894
+validation_r2_score                                      -1.689470
+[08/11/2026 04:41:56 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.021809
+test_logS_scaled_loss                               0.854505
+test_dlogSdT_scaled_loss                            0.167304
+test_logS_within_0_7_percentage                     0.280199
+test_logS_within_1_0_percentage                     0.379514
+test_root_mean_squared_error_loss                   2.473770
+test_mean_absolute_error_score                      1.762832
+test_weighted_mean_absolute_percentage_error_score  0.349987
+test_r2_score                                       0.321919
+[08/11/2026 04:41:56 PM __main__] INFO:   coarse [lr3e-05_h3400_L3] fold0 RMSE=2.4738
+[08/11/2026 04:41:57 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:43:05 PM fastprop.model] INFO: Elapsed time during training: 0:01:08.169308
+[08/11/2026 04:43:05 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h2000_L2/checkpoints/repetition-1-epoch=30-val_loss=0.00.ckpt
+[08/11/2026 04:43:20 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.182494
+validation_logS_scaled_loss                               0.970515
+validation_dlogSdT_scaled_loss                            0.211979
+validation_logS_within_0_7_percentage                     0.189103
+validation_logS_within_1_0_percentage                     0.290064
+validation_root_mean_squared_error_loss                   2.636351
+validation_mean_absolute_error_score                      2.160431
+validation_weighted_mean_absolute_percentage_error_score  0.571501
+validation_r2_score                                      -1.770583
+[08/11/2026 04:43:20 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.003206
+test_logS_scaled_loss                               0.836188
+test_dlogSdT_scaled_loss                            0.167018
+test_logS_within_0_7_percentage                     0.260585
+test_logS_within_1_0_percentage                     0.363014
+test_root_mean_squared_error_loss                   2.447112
+test_mean_absolute_error_score                      1.767272
+test_weighted_mean_absolute_percentage_error_score  0.350869
+test_r2_score                                       0.336454
+[08/11/2026 04:43:20 PM __main__] INFO:   coarse [lr0.0001_h2000_L2] fold0 RMSE=2.4471
+[08/11/2026 04:43:21 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:44:20 PM fastprop.model] INFO: Elapsed time during training: 0:00:58.633291
+[08/11/2026 04:44:20 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h2000_L3/checkpoints/repetition-1-epoch=14-val_loss=0.00.ckpt
+[08/11/2026 04:44:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.166131
+validation_logS_scaled_loss                               0.940282
+validation_dlogSdT_scaled_loss                            0.225849
+validation_logS_within_0_7_percentage                     0.149038
+validation_logS_within_1_0_percentage                     0.270833
+validation_root_mean_squared_error_loss                   2.594963
+validation_mean_absolute_error_score                      2.177224
+validation_weighted_mean_absolute_percentage_error_score  0.575943
+validation_r2_score                                      -1.684276
+[08/11/2026 04:44:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.041063
+test_logS_scaled_loss                               0.882660
+test_dlogSdT_scaled_loss                            0.158403
+test_logS_within_0_7_percentage                     0.245330
+test_logS_within_1_0_percentage                     0.339041
+test_root_mean_squared_error_loss                   2.514193
+test_mean_absolute_error_score                      1.829859
+test_weighted_mean_absolute_percentage_error_score  0.363295
+test_r2_score                                       0.299577
+[08/11/2026 04:44:41 PM __main__] INFO:   coarse [lr0.0001_h2000_L3] fold0 RMSE=2.5142
+[08/11/2026 04:44:42 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:46:54 PM fastprop.model] INFO: Elapsed time during training: 0:02:11.798974
+[08/11/2026 04:46:54 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h3000_L2/checkpoints/repetition-1-epoch=48-val_loss=0.00.ckpt
+[08/11/2026 04:47:12 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.119572
+validation_logS_scaled_loss                               0.891032
+validation_dlogSdT_scaled_loss                            0.228540
+validation_logS_within_0_7_percentage                     0.153846
+validation_logS_within_1_0_percentage                     0.275641
+validation_root_mean_squared_error_loss                   2.526089
+validation_mean_absolute_error_score                      2.110821
+validation_weighted_mean_absolute_percentage_error_score  0.558377
+validation_r2_score                                      -1.543679
+[08/11/2026 04:47:12 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.013217
+test_logS_scaled_loss                               0.840128
+test_dlogSdT_scaled_loss                            0.173089
+test_logS_within_0_7_percentage                     0.266812
+test_logS_within_1_0_percentage                     0.368306
+test_root_mean_squared_error_loss                   2.452871
+test_mean_absolute_error_score                      1.766538
+test_weighted_mean_absolute_percentage_error_score  0.350723
+test_r2_score                                       0.333328
+[08/11/2026 04:47:12 PM __main__] INFO:   coarse [lr0.0001_h3000_L2] fold0 RMSE=2.4529
+[08/11/2026 04:47:13 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:49:19 PM fastprop.model] INFO: Elapsed time during training: 0:02:06.003648
+[08/11/2026 04:49:19 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h3000_L3/checkpoints/repetition-1-epoch=30-val_loss=0.00.ckpt
+[08/11/2026 04:49:34 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.089087
+validation_logS_scaled_loss                               0.853062
+validation_dlogSdT_scaled_loss                            0.236025
+validation_logS_within_0_7_percentage                     0.192308
+validation_logS_within_1_0_percentage                     0.341346
+validation_root_mean_squared_error_loss                   2.471680
+validation_mean_absolute_error_score                      2.030363
+validation_weighted_mean_absolute_percentage_error_score  0.537094
+validation_r2_score                                      -1.435283
+[08/11/2026 04:49:34 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.004262
+test_logS_scaled_loss                               0.835352
+test_dlogSdT_scaled_loss                            0.168910
+test_logS_within_0_7_percentage                     0.263699
+test_logS_within_1_0_percentage                     0.358966
+test_root_mean_squared_error_loss                   2.445889
+test_mean_absolute_error_score                      1.762297
+test_weighted_mean_absolute_percentage_error_score  0.349881
+test_r2_score                                       0.337118
+[08/11/2026 04:49:34 PM __main__] INFO:   coarse [lr0.0001_h3000_L3] fold0 RMSE=2.4459
+[08/11/2026 04:49:35 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:51:01 PM fastprop.model] INFO: Elapsed time during training: 0:01:25.800360
+[08/11/2026 04:51:01 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h3400_L2/checkpoints/repetition-1-epoch=21-val_loss=0.00.ckpt
+[08/11/2026 04:51:21 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.128725
+validation_logS_scaled_loss                               0.917130
+validation_dlogSdT_scaled_loss                            0.211595
+validation_logS_within_0_7_percentage                     0.177885
+validation_logS_within_1_0_percentage                     0.283654
+validation_root_mean_squared_error_loss                   2.562817
+validation_mean_absolute_error_score                      2.101301
+validation_weighted_mean_absolute_percentage_error_score  0.555859
+validation_r2_score                                      -1.618182
+[08/11/2026 04:51:21 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.050366
+test_logS_scaled_loss                               0.886825
+test_dlogSdT_scaled_loss                            0.163542
+test_logS_within_0_7_percentage                     0.260274
+test_logS_within_1_0_percentage                     0.355230
+test_root_mean_squared_error_loss                   2.520118
+test_mean_absolute_error_score                      1.826704
+test_weighted_mean_absolute_percentage_error_score  0.362669
+test_r2_score                                       0.296272
+[08/11/2026 04:51:21 PM __main__] INFO:   coarse [lr0.0001_h3400_L2] fold0 RMSE=2.5201
+[08/11/2026 04:51:22 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:53:19 PM fastprop.model] INFO: Elapsed time during training: 0:01:56.673015
+[08/11/2026 04:53:19 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0001_h3400_L3/checkpoints/repetition-1-epoch=11-val_loss=0.00.ckpt
+[08/11/2026 04:53:33 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.112280
+validation_logS_scaled_loss                               0.878377
+validation_dlogSdT_scaled_loss                            0.233903
+validation_logS_within_0_7_percentage                     0.192308
+validation_logS_within_1_0_percentage                     0.275641
+validation_root_mean_squared_error_loss                   2.508086
+validation_mean_absolute_error_score                      2.062920
+validation_weighted_mean_absolute_percentage_error_score  0.545706
+validation_r2_score                                      -1.507551
+[08/11/2026 04:53:33 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.991326
+test_logS_scaled_loss                               0.824738
+test_dlogSdT_scaled_loss                            0.166588
+test_logS_within_0_7_percentage                     0.250934
+test_logS_within_1_0_percentage                     0.357410
+test_root_mean_squared_error_loss                   2.430300
+test_mean_absolute_error_score                      1.752918
+test_weighted_mean_absolute_percentage_error_score  0.348019
+test_r2_score                                       0.345540
+[08/11/2026 04:53:33 PM __main__] INFO:   coarse [lr0.0001_h3400_L3] fold0 RMSE=2.4303
+[08/11/2026 04:53:34 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:54:18 PM fastprop.model] INFO: Elapsed time during training: 0:00:43.877627
+[08/11/2026 04:54:18 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h2000_L2/checkpoints/repetition-1-epoch=18-val_loss=0.00.ckpt
+[08/11/2026 04:54:31 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.061105
+validation_logS_scaled_loss                               0.836909
+validation_dlogSdT_scaled_loss                            0.224196
+validation_logS_within_0_7_percentage                     0.136218
+validation_logS_within_1_0_percentage                     0.238782
+validation_root_mean_squared_error_loss                   2.448168
+validation_mean_absolute_error_score                      2.091704
+validation_weighted_mean_absolute_percentage_error_score  0.553320
+validation_r2_score                                      -1.389171
+[08/11/2026 04:54:31 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.055020
+test_logS_scaled_loss                               0.885843
+test_dlogSdT_scaled_loss                            0.169177
+test_logS_within_0_7_percentage                     0.245019
+test_logS_within_1_0_percentage                     0.340909
+test_root_mean_squared_error_loss                   2.518723
+test_mean_absolute_error_score                      1.835159
+test_weighted_mean_absolute_percentage_error_score  0.364347
+test_r2_score                                       0.297051
+[08/11/2026 04:54:31 PM __main__] INFO:   coarse [lr0.0003_h2000_L2] fold0 RMSE=2.5187
+[08/11/2026 04:54:31 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:55:28 PM fastprop.model] INFO: Elapsed time during training: 0:00:56.724488
+[08/11/2026 04:55:28 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h2000_L3/checkpoints/repetition-1-epoch=17-val_loss=0.00.ckpt
+[08/11/2026 04:55:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.145348
+validation_logS_scaled_loss                               0.904368
+validation_dlogSdT_scaled_loss                            0.240980
+validation_logS_within_0_7_percentage                     0.176282
+validation_logS_within_1_0_percentage                     0.283654
+validation_root_mean_squared_error_loss                   2.544923
+validation_mean_absolute_error_score                      2.113260
+validation_weighted_mean_absolute_percentage_error_score  0.559022
+validation_r2_score                                      -1.581749
+[08/11/2026 04:55:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.007793
+test_logS_scaled_loss                               0.840389
+test_dlogSdT_scaled_loss                            0.167405
+test_logS_within_0_7_percentage                     0.273039
+test_logS_within_1_0_percentage                     0.358655
+test_root_mean_squared_error_loss                   2.453252
+test_mean_absolute_error_score                      1.735731
+test_weighted_mean_absolute_percentage_error_score  0.344607
+test_r2_score                                       0.333121
+[08/11/2026 04:55:41 PM __main__] INFO:   coarse [lr0.0003_h2000_L3] fold0 RMSE=2.4533
+[08/11/2026 04:55:41 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:56:36 PM fastprop.model] INFO: Elapsed time during training: 0:00:54.739348
+[08/11/2026 04:56:36 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h3000_L2/checkpoints/repetition-1-epoch=10-val_loss=0.00.ckpt
+[08/11/2026 04:56:49 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.084201
+validation_logS_scaled_loss                               0.861144
+validation_dlogSdT_scaled_loss                            0.223056
+validation_logS_within_0_7_percentage                     0.181090
+validation_logS_within_1_0_percentage                     0.270833
+validation_root_mean_squared_error_loss                   2.483362
+validation_mean_absolute_error_score                      2.086048
+validation_weighted_mean_absolute_percentage_error_score  0.551824
+validation_r2_score                                      -1.458356
+[08/11/2026 04:56:49 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.031720
+test_logS_scaled_loss                               0.863536
+test_dlogSdT_scaled_loss                            0.168184
+test_logS_within_0_7_percentage                     0.246264
+test_logS_within_1_0_percentage                     0.346513
+test_root_mean_squared_error_loss                   2.486808
+test_mean_absolute_error_score                      1.786623
+test_weighted_mean_absolute_percentage_error_score  0.354711
+test_r2_score                                       0.314752
+[08/11/2026 04:56:49 PM __main__] INFO:   coarse [lr0.0003_h3000_L2] fold0 RMSE=2.4868
+[08/11/2026 04:56:49 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:58:12 PM fastprop.model] INFO: Elapsed time during training: 0:01:22.061551
+[08/11/2026 04:58:12 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h3000_L3/checkpoints/repetition-1-epoch=12-val_loss=0.00.ckpt
+[08/11/2026 04:58:26 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.060110
+validation_logS_scaled_loss                               0.819596
+validation_dlogSdT_scaled_loss                            0.240515
+validation_logS_within_0_7_percentage                     0.160256
+validation_logS_within_1_0_percentage                     0.256410
+validation_root_mean_squared_error_loss                   2.422712
+validation_mean_absolute_error_score                      2.031176
+validation_weighted_mean_absolute_percentage_error_score  0.537309
+validation_r2_score                                      -1.339745
+[08/11/2026 04:58:26 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.004293
+test_logS_scaled_loss                               0.834328
+test_dlogSdT_scaled_loss                            0.169965
+test_logS_within_0_7_percentage                     0.274284
+test_logS_within_1_0_percentage                     0.380137
+test_root_mean_squared_error_loss                   2.444389
+test_mean_absolute_error_score                      1.752651
+test_weighted_mean_absolute_percentage_error_score  0.347966
+test_r2_score                                       0.337930
+[08/11/2026 04:58:26 PM __main__] INFO:   coarse [lr0.0003_h3000_L3] fold0 RMSE=2.4444
+[08/11/2026 04:58:26 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 04:59:27 PM fastprop.model] INFO: Elapsed time during training: 0:01:01.019301
+[08/11/2026 04:59:27 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h3400_L2/checkpoints/repetition-1-epoch=08-val_loss=0.00.ckpt
+[08/11/2026 04:59:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.117641
+validation_logS_scaled_loss                               0.893047
+validation_dlogSdT_scaled_loss                            0.224594
+validation_logS_within_0_7_percentage                     0.153846
+validation_logS_within_1_0_percentage                     0.306090
+validation_root_mean_squared_error_loss                   2.528944
+validation_mean_absolute_error_score                      2.093122
+validation_weighted_mean_absolute_percentage_error_score  0.553695
+validation_r2_score                                      -1.549430
+[08/11/2026 04:59:41 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.027876
+test_logS_scaled_loss                               0.861383
+test_dlogSdT_scaled_loss                            0.166494
+test_logS_within_0_7_percentage                     0.264010
+test_logS_within_1_0_percentage                     0.362391
+test_root_mean_squared_error_loss                   2.483705
+test_mean_absolute_error_score                      1.787184
+test_weighted_mean_absolute_percentage_error_score  0.354822
+test_r2_score                                       0.316462
+[08/11/2026 04:59:41 PM __main__] INFO:   coarse [lr0.0003_h3400_L2] fold0 RMSE=2.4837
+[08/11/2026 04:59:41 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 05:01:35 PM fastprop.model] INFO: Elapsed time during training: 0:01:53.713381
+[08/11/2026 05:01:35 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/coarse/lr0.0003_h3400_L3/checkpoints/repetition-1-epoch=16-val_loss=0.00.ckpt
+[08/11/2026 05:01:51 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.124680
+validation_logS_scaled_loss                               0.893429
+validation_dlogSdT_scaled_loss                            0.231251
+validation_logS_within_0_7_percentage                     0.192308
+validation_logS_within_1_0_percentage                     0.344551
+validation_root_mean_squared_error_loss                   2.529484
+validation_mean_absolute_error_score                      2.049114
+validation_weighted_mean_absolute_percentage_error_score  0.542054
+validation_r2_score                                      -1.550520
+[08/11/2026 05:01:51 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.997192
+test_logS_scaled_loss                               0.833244
+test_dlogSdT_scaled_loss                            0.163948
+test_logS_within_0_7_percentage                     0.271482
+test_logS_within_1_0_percentage                     0.358032
+test_root_mean_squared_error_loss                   2.442801
+test_mean_absolute_error_score                      1.754084
+test_weighted_mean_absolute_percentage_error_score  0.348251
+test_r2_score                                       0.338791
+[08/11/2026 05:01:51 PM __main__] INFO:   coarse [lr0.0003_h3400_L3] fold0 RMSE=2.4428
+[08/11/2026 05:01:51 PM __main__] INFO: coarse kept top-4: ['lr0.0001_h3400_L3', 'lr0.0003_h3400_L3', 'lr0.0003_h3000_L3', 'lr0.0001_h3000_L3']
+[08/11/2026 05:01:51 PM __main__] INFO: ===== full 3-fold on 4 configs =====
+[08/11/2026 05:01:51 PM __main__] INFO: [1/4] lr0.0001_h3400_L3
+[08/11/2026 05:01:51 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 05:06:09 PM fastprop.model] INFO: Elapsed time during training: 0:04:17.665984
+[08/11/2026 05:06:09 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3400_L3/fold0/checkpoints/repetition-1-epoch=58-val_loss=0.00.ckpt
+[08/11/2026 05:06:25 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.050327
+validation_logS_scaled_loss                               0.801615
+validation_dlogSdT_scaled_loss                            0.248712
+validation_logS_within_0_7_percentage                     0.197115
+validation_logS_within_1_0_percentage                     0.315705
+validation_root_mean_squared_error_loss                   2.395990
+validation_mean_absolute_error_score                      1.959881
+validation_weighted_mean_absolute_percentage_error_score  0.518449
+validation_r2_score                                      -1.288415
+[08/11/2026 05:06:25 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.012587
+test_logS_scaled_loss                               0.831944
+test_dlogSdT_scaled_loss                            0.180642
+test_logS_within_0_7_percentage                     0.286115
+test_logS_within_1_0_percentage                     0.374533
+test_root_mean_squared_error_loss                   2.440895
+test_mean_absolute_error_score                      1.732767
+test_weighted_mean_absolute_percentage_error_score  0.344018
+test_r2_score                                       0.339822
+[08/11/2026 05:06:25 PM __main__] INFO:   [lr0.0001_h3400_L3] fold0 RMSE=2.4409
+[08/11/2026 05:06:25 PM train] INFO: [grad] mask阈值(|grad|<1.164, train 99.9%分位) | 置NaN 103/9636 (1.1%) | 保留的负梯度 11
+[08/11/2026 05:09:10 PM fastprop.model] INFO: Elapsed time during training: 0:02:44.947884
+[08/11/2026 05:09:10 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3400_L3/fold1/checkpoints/repetition-1-epoch=39-val_loss=0.00.ckpt
+[08/11/2026 05:09:26 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.839555
+validation_logS_scaled_loss                               0.693532
+validation_dlogSdT_scaled_loss                            0.146024
+validation_logS_within_0_7_percentage                     0.289631
+validation_logS_within_1_0_percentage                     0.369487
+validation_root_mean_squared_error_loss                   2.325754
+validation_mean_absolute_error_score                      1.831903
+validation_weighted_mean_absolute_percentage_error_score  0.488655
+validation_r2_score                                      -0.464766
+[08/11/2026 05:09:26 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.794642
+test_logS_scaled_loss                               0.655708
+test_dlogSdT_scaled_loss                            0.138934
+test_logS_within_0_7_percentage                     0.325031
+test_logS_within_1_0_percentage                     0.444271
+test_root_mean_squared_error_loss                   2.261444
+test_mean_absolute_error_score                      1.622807
+test_weighted_mean_absolute_percentage_error_score  0.328185
+test_r2_score                                       0.340274
+[08/11/2026 05:09:26 PM __main__] INFO:   [lr0.0001_h3400_L3] fold1 RMSE=2.2614
+[08/11/2026 05:09:26 PM train] INFO: [grad] mask阈值(|grad|<1.238, train 99.9%分位) | 置NaN 98/9636 (1.0%) | 保留的负梯度 10
+[08/11/2026 05:10:45 PM fastprop.model] INFO: Elapsed time during training: 0:01:18.619136
+[08/11/2026 05:10:45 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3400_L3/fold2/checkpoints/repetition-1-epoch=05-val_loss=0.00.ckpt
+[08/11/2026 05:10:59 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.615550
+validation_logS_scaled_loss                               0.570699
+validation_dlogSdT_scaled_loss                            0.044852
+validation_logS_within_0_7_percentage                     0.554131
+validation_logS_within_1_0_percentage                     0.678063
+validation_root_mean_squared_error_loss                   2.151140
+validation_mean_absolute_error_score                      1.135941
+validation_weighted_mean_absolute_percentage_error_score  0.230217
+validation_r2_score                                       0.567460
+[08/11/2026 05:10:59 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.675805
+test_logS_scaled_loss                               0.526671
+test_dlogSdT_scaled_loss                            0.149134
+test_logS_within_0_7_percentage                     0.286426
+test_logS_within_1_0_percentage                     0.415940
+test_root_mean_squared_error_loss                   2.066498
+test_mean_absolute_error_score                      1.566674
+test_weighted_mean_absolute_percentage_error_score  0.317238
+test_r2_score                                       0.282904
+[08/11/2026 05:10:59 PM __main__] INFO:   [lr0.0001_h3400_L3] fold2 RMSE=2.0665
+[08/11/2026 05:10:59 PM __main__] INFO:   -> RMSE 2.2563 ± 0.1529
+[08/11/2026 05:10:59 PM __main__] INFO: [2/4] lr0.0003_h3400_L3
+[08/11/2026 05:10:59 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 05:12:59 PM fastprop.model] INFO: Elapsed time during training: 0:01:59.323380
+[08/11/2026 05:12:59 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3400_L3/fold0/checkpoints/repetition-1-epoch=20-val_loss=0.00.ckpt
+[08/11/2026 05:13:13 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.145339
+validation_logS_scaled_loss                               0.902751
+validation_dlogSdT_scaled_loss                            0.242588
+validation_logS_within_0_7_percentage                     0.195513
+validation_logS_within_1_0_percentage                     0.290064
+validation_root_mean_squared_error_loss                   2.542647
+validation_mean_absolute_error_score                      2.091251
+validation_weighted_mean_absolute_percentage_error_score  0.553200
+validation_r2_score                                      -1.577133
+[08/11/2026 05:13:13 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.043561
+test_logS_scaled_loss                               0.866510
+test_dlogSdT_scaled_loss                            0.177051
+test_logS_within_0_7_percentage                     0.274595
+test_logS_within_1_0_percentage                     0.372665
+test_root_mean_squared_error_loss                   2.491087
+test_mean_absolute_error_score                      1.772570
+test_weighted_mean_absolute_percentage_error_score  0.351921
+test_r2_score                                       0.312392
+[08/11/2026 05:13:13 PM __main__] INFO:   [lr0.0003_h3400_L3] fold0 RMSE=2.4911
+[08/11/2026 05:13:14 PM train] INFO: [grad] mask阈值(|grad|<1.164, train 99.9%分位) | 置NaN 103/9636 (1.1%) | 保留的负梯度 11
+[08/11/2026 05:15:57 PM fastprop.model] INFO: Elapsed time during training: 0:02:42.870003
+[08/11/2026 05:15:57 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3400_L3/fold1/checkpoints/repetition-1-epoch=37-val_loss=0.00.ckpt
+[08/11/2026 05:16:12 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.853614
+validation_logS_scaled_loss                               0.699165
+validation_dlogSdT_scaled_loss                            0.154450
+validation_logS_within_0_7_percentage                     0.338498
+validation_logS_within_1_0_percentage                     0.392134
+validation_root_mean_squared_error_loss                   2.335180
+validation_mean_absolute_error_score                      1.748832
+validation_weighted_mean_absolute_percentage_error_score  0.466496
+validation_r2_score                                      -0.476663
+[08/11/2026 05:16:12 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.872077
+test_logS_scaled_loss                               0.720015
+test_dlogSdT_scaled_loss                            0.152063
+test_logS_within_0_7_percentage                     0.298879
+test_logS_within_1_0_percentage                     0.391345
+test_root_mean_squared_error_loss                   2.369742
+test_mean_absolute_error_score                      1.704980
+test_weighted_mean_absolute_percentage_error_score  0.344803
+test_r2_score                                       0.275574
+[08/11/2026 05:16:12 PM __main__] INFO:   [lr0.0003_h3400_L3] fold1 RMSE=2.3697
+[08/11/2026 05:16:12 PM train] INFO: [grad] mask阈值(|grad|<1.238, train 99.9%分位) | 置NaN 98/9636 (1.0%) | 保留的负梯度 10
+[08/11/2026 05:18:02 PM fastprop.model] INFO: Elapsed time during training: 0:01:49.949286
+[08/11/2026 05:18:02 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3400_L3/fold2/checkpoints/repetition-1-epoch=14-val_loss=0.00.ckpt
+[08/11/2026 05:18:17 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.685873
+validation_logS_scaled_loss                               0.604186
+validation_dlogSdT_scaled_loss                            0.081686
+validation_logS_within_0_7_percentage                     0.613960
+validation_logS_within_1_0_percentage                     0.736467
+validation_root_mean_squared_error_loss                   2.213353
+validation_mean_absolute_error_score                      1.098740
+validation_weighted_mean_absolute_percentage_error_score  0.222678
+validation_r2_score                                       0.542079
+[08/11/2026 05:18:17 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.689788
+test_logS_scaled_loss                               0.554284
+test_dlogSdT_scaled_loss                            0.135504
+test_logS_within_0_7_percentage                     0.287671
+test_logS_within_1_0_percentage                     0.410959
+test_root_mean_squared_error_loss                   2.119977
+test_mean_absolute_error_score                      1.566921
+test_weighted_mean_absolute_percentage_error_score  0.317288
+test_r2_score                                       0.245307
+[08/11/2026 05:18:17 PM __main__] INFO:   [lr0.0003_h3400_L3] fold2 RMSE=2.1200
+[08/11/2026 05:18:17 PM __main__] INFO:   -> RMSE 2.3269 ± 0.1545
+[08/11/2026 05:18:17 PM __main__] INFO: [3/4] lr0.0003_h3000_L3
+[08/11/2026 05:18:18 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 05:19:43 PM fastprop.model] INFO: Elapsed time during training: 0:01:24.673885
+[08/11/2026 05:19:43 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3000_L3/fold0/checkpoints/repetition-1-epoch=12-val_loss=0.00.ckpt
+[08/11/2026 05:19:57 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.092481
+validation_logS_scaled_loss                               0.861869
+validation_dlogSdT_scaled_loss                            0.230613
+validation_logS_within_0_7_percentage                     0.160256
+validation_logS_within_1_0_percentage                     0.245192
+validation_root_mean_squared_error_loss                   2.484406
+validation_mean_absolute_error_score                      2.104797
+validation_weighted_mean_absolute_percentage_error_score  0.556784
+validation_r2_score                                      -1.460424
+[08/11/2026 05:19:57 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.009260
+test_logS_scaled_loss                               0.848713
+test_dlogSdT_scaled_loss                            0.160547
+test_logS_within_0_7_percentage                     0.280511
+test_logS_within_1_0_percentage                     0.382005
+test_root_mean_squared_error_loss                   2.465372
+test_mean_absolute_error_score                      1.739474
+test_weighted_mean_absolute_percentage_error_score  0.345350
+test_r2_score                                       0.326515
+[08/11/2026 05:19:57 PM __main__] INFO:   [lr0.0003_h3000_L3] fold0 RMSE=2.4654
+[08/11/2026 05:19:57 PM train] INFO: [grad] mask阈值(|grad|<1.164, train 99.9%分位) | 置NaN 103/9636 (1.1%) | 保留的负梯度 11
+[08/11/2026 05:21:54 PM fastprop.model] INFO: Elapsed time during training: 0:01:56.043590
+[08/11/2026 05:21:54 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3000_L3/fold1/checkpoints/repetition-1-epoch=30-val_loss=0.00.ckpt
+[08/11/2026 05:22:08 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.862500
+validation_logS_scaled_loss                               0.707412
+validation_dlogSdT_scaled_loss                            0.155088
+validation_logS_within_0_7_percentage                     0.313468
+validation_logS_within_1_0_percentage                     0.369487
+validation_root_mean_squared_error_loss                   2.348912
+validation_mean_absolute_error_score                      1.825498
+validation_weighted_mean_absolute_percentage_error_score  0.486946
+validation_r2_score                                      -0.494081
+[08/11/2026 05:22:08 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.854716
+test_logS_scaled_loss                               0.703484
+test_dlogSdT_scaled_loss                            0.151231
+test_logS_within_0_7_percentage                     0.307908
+test_logS_within_1_0_percentage                     0.415318
+test_root_mean_squared_error_loss                   2.342382
+test_mean_absolute_error_score                      1.681661
+test_weighted_mean_absolute_percentage_error_score  0.340087
+test_r2_score                                       0.292205
+[08/11/2026 05:22:09 PM __main__] INFO:   [lr0.0003_h3000_L3] fold1 RMSE=2.3424
+[08/11/2026 05:22:09 PM train] INFO: [grad] mask阈值(|grad|<1.238, train 99.9%分位) | 置NaN 98/9636 (1.0%) | 保留的负梯度 10
+[08/11/2026 05:23:52 PM fastprop.model] INFO: Elapsed time during training: 0:01:42.662273
+[08/11/2026 05:23:52 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0003_h3000_L3/fold2/checkpoints/repetition-1-epoch=22-val_loss=0.00.ckpt
+[08/11/2026 05:24:06 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.643347
+validation_logS_scaled_loss                               0.554533
+validation_dlogSdT_scaled_loss                            0.088815
+validation_logS_within_0_7_percentage                     0.574074
+validation_logS_within_1_0_percentage                     0.693732
+validation_root_mean_squared_error_loss                   2.120453
+validation_mean_absolute_error_score                      1.078061
+validation_weighted_mean_absolute_percentage_error_score  0.218487
+validation_r2_score                                       0.579713
+[08/11/2026 05:24:06 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.691163
+test_logS_scaled_loss                               0.541995
+test_dlogSdT_scaled_loss                            0.149168
+test_logS_within_0_7_percentage                     0.286426
+test_logS_within_1_0_percentage                     0.422167
+test_root_mean_squared_error_loss                   2.096345
+test_mean_absolute_error_score                      1.550687
+test_weighted_mean_absolute_percentage_error_score  0.314001
+test_r2_score                                       0.262039
+[08/11/2026 05:24:06 PM __main__] INFO:   [lr0.0003_h3000_L3] fold2 RMSE=2.0963
+[08/11/2026 05:24:06 PM __main__] INFO:   -> RMSE 2.3014 ± 0.1534
+[08/11/2026 05:24:06 PM __main__] INFO: [4/4] lr0.0001_h3000_L3
+[08/11/2026 05:24:07 PM train] INFO: [grad] mask阈值(|grad|<1.933, train 99.9%分位) | 置NaN 90/9636 (0.9%) | 保留的负梯度 11
+[08/11/2026 05:25:24 PM fastprop.model] INFO: Elapsed time during training: 0:01:16.583306
+[08/11/2026 05:25:24 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3000_L3/fold0/checkpoints/repetition-1-epoch=10-val_loss=0.00.ckpt
+[08/11/2026 05:25:38 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                1.171200
+validation_logS_scaled_loss                               0.945695
+validation_dlogSdT_scaled_loss                            0.225505
+validation_logS_within_0_7_percentage                     0.150641
+validation_logS_within_1_0_percentage                     0.304487
+validation_root_mean_squared_error_loss                   2.602421
+validation_mean_absolute_error_score                      2.144896
+validation_weighted_mean_absolute_percentage_error_score  0.567391
+validation_r2_score                                      -1.699727
+[08/11/2026 05:25:38 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                1.021709
+test_logS_scaled_loss                               0.858407
+test_dlogSdT_scaled_loss                            0.163302
+test_logS_within_0_7_percentage                     0.280822
+test_logS_within_1_0_percentage                     0.374844
+test_root_mean_squared_error_loss                   2.479412
+test_mean_absolute_error_score                      1.743331
+test_weighted_mean_absolute_percentage_error_score  0.346116
+test_r2_score                                       0.318823
+[08/11/2026 05:25:38 PM __main__] INFO:   [lr0.0001_h3000_L3] fold0 RMSE=2.4794
+[08/11/2026 05:25:38 PM train] INFO: [grad] mask阈值(|grad|<1.164, train 99.9%分位) | 置NaN 103/9636 (1.1%) | 保留的负梯度 11
+[08/11/2026 05:28:55 PM fastprop.model] INFO: Elapsed time during training: 0:03:16.335731
+[08/11/2026 05:28:55 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3000_L3/fold1/checkpoints/repetition-1-epoch=69-val_loss=0.00.ckpt
+[08/11/2026 05:29:10 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.823641
+validation_logS_scaled_loss                               0.673349
+validation_dlogSdT_scaled_loss                            0.150292
+validation_logS_within_0_7_percentage                     0.308701
+validation_logS_within_1_0_percentage                     0.362336
+validation_root_mean_squared_error_loss                   2.291662
+validation_mean_absolute_error_score                      1.775886
+validation_weighted_mean_absolute_percentage_error_score  0.473712
+validation_r2_score                                      -0.422139
+[08/11/2026 05:29:10 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.827547
+test_logS_scaled_loss                               0.682923
+test_dlogSdT_scaled_loss                            0.144624
+test_logS_within_0_7_percentage                     0.311644
+test_logS_within_1_0_percentage                     0.428082
+test_root_mean_squared_error_loss                   2.307897
+test_mean_absolute_error_score                      1.654738
+test_weighted_mean_absolute_percentage_error_score  0.334643
+test_r2_score                                       0.312892
+[08/11/2026 05:29:10 PM __main__] INFO:   [lr0.0001_h3000_L3] fold1 RMSE=2.3079
+[08/11/2026 05:29:11 PM train] INFO: [grad] mask阈值(|grad|<1.238, train 99.9%分位) | 置NaN 98/9636 (1.0%) | 保留的负梯度 10
+[08/11/2026 05:30:22 PM fastprop.model] INFO: Elapsed time during training: 0:01:11.090008
+[08/11/2026 05:30:22 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/hpo_output/hpo_1786437076/lr0.0001_h3000_L3/fold2/checkpoints/repetition-1-epoch=05-val_loss=0.00.ckpt
+[08/11/2026 05:30:37 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.612885
+validation_logS_scaled_loss                               0.570250
+validation_dlogSdT_scaled_loss                            0.042636
+validation_logS_within_0_7_percentage                     0.612536
+validation_logS_within_1_0_percentage                     0.720798
+validation_root_mean_squared_error_loss                   2.150293
+validation_mean_absolute_error_score                      1.043816
+validation_weighted_mean_absolute_percentage_error_score  0.211546
+validation_r2_score                                       0.567801
+[08/11/2026 05:30:37 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.682400
+test_logS_scaled_loss                               0.526392
+test_dlogSdT_scaled_loss                            0.156008
+test_logS_within_0_7_percentage                     0.328144
+test_logS_within_1_0_percentage                     0.428082
+test_root_mean_squared_error_loss                   2.065950
+test_mean_absolute_error_score                      1.547308
+test_weighted_mean_absolute_percentage_error_score  0.313316
+test_r2_score                                       0.283283
+[08/11/2026 05:30:37 PM __main__] INFO:   [lr0.0001_h3000_L3] fold2 RMSE=2.0660
+[08/11/2026 05:30:37 PM __main__] INFO:   -> RMSE 2.2844 ± 0.1696
+[08/11/2026 05:30:37 PM __main__] INFO: 
+===== HPO results (sorted by mean holdout RMSE) =====
+   learning_rate  hidden_size  num_layers  rmse_mean  rmse_std  mean_absolute_error_score_mean  mean_absolute_error_score_std  logS_within_1_0_percentage_mean  logS_within_1_0_percentage_std
+0         0.0001         3400           3   2.256279  0.152891                        1.640749                       0.068984                         0.411582                        0.028637
+1         0.0001         3000           3   2.284420  0.169609                        1.648459                       0.080149                         0.410336                        0.025097
+2         0.0003         3000           3   2.301366  0.153421                        1.657274                       0.078977                         0.406496                        0.017542
+3         0.0003         3400           3   2.326936  0.154499                        1.681490                       0.085583                         0.391656                        0.015635
+[08/11/2026 05:30:37 PM __main__] INFO: 
+BEST config: lr=0.0001 hidden_size=3400 num_layers=3 | RMSE=2.2563±0.1529
+[08/11/2026 05:30:37 PM __main__] INFO: [results] wrote ../hpo_output/hpo_1786437076/hpo_results.csv

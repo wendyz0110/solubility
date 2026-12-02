@@ -1,0 +1,104 @@
+[08/18/2026 03:01:52 PM __main__] INFO: [LNX-1] target=ln(mole_fraction), rows 74595 -> 74595, ln x range [-19.93, -0.05]
+[08/18/2026 03:01:53 PM __main__] INFO: [data] 描述符 NaN 单元 38039013 个,交给 standard_scale 内部插补(不预处理)
+[08/18/2026 03:01:53 PM __main__] INFO: [data] 74595 -> 74595 行,1004 溶质,split=solute,target=ln(Solubility(mole_fraction))
+[08/18/2026 03:01:53 PM __main__] INFO: Run 'tensorboard --logdir ../output/lnx_1787036511/tensorboard_logs' to track training.
+[08/18/2026 03:01:53 PM __main__] INFO: Training model 1 of 4 (random_seed=3511)
+[08/18/2026 03:01:54 PM __main__] INFO: train: 66274 (89%) validation: 8321 (11%)
+[08/18/2026 03:01:54 PM __main__] INFO: [LNX-2] 划分已存: split_replicate0_seed3511.json  (train 903 溶质/66274 行, val 101 溶质/8321 行)
+[08/18/2026 03:01:58 PM __main__] WARNING: Masking 556 of 74595 gradients!
+[08/18/2026 03:01:58 PM __main__] INFO: 74039 of 74595 were positive!
+[08/18/2026 03:13:13 PM fastprop.model] INFO: Elapsed time during training: 0:11:14.732123
+[08/18/2026 03:13:13 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1787036511/checkpoints/repetition-1-epoch=00-val_loss=0.00.ckpt
+[08/18/2026 03:13:22 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.686380
+validation_logS_scaled_loss                               0.575969
+validation_dlogSdT_scaled_loss                            0.110411
+validation_logS_within_0_7_percentage                     0.303810
+validation_logS_within_1_0_percentage                     0.438649
+validation_root_mean_squared_error_loss                   1.868712
+validation_mean_absolute_error_score                      1.428664
+validation_weighted_mean_absolute_percentage_error_score  0.285966
+validation_r2_score                                       0.523720
+[08/18/2026 03:13:22 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+Empty DataFrame
+Columns: [value]
+Index: []
+[08/18/2026 03:13:22 PM __main__] INFO: Training model 2 of 4 (random_seed=3512)
+[08/18/2026 03:13:22 PM __main__] INFO: train: 67458 (90%) validation: 7137 (10%)
+[08/18/2026 03:13:22 PM __main__] INFO: [LNX-2] 划分已存: split_replicate1_seed3512.json  (train 903 溶质/67458 行, val 101 溶质/7137 行)
+[08/18/2026 03:13:26 PM __main__] WARNING: Masking 555 of 74595 gradients!
+[08/18/2026 03:13:26 PM __main__] INFO: 74040 of 74595 were positive!
+[08/18/2026 03:27:13 PM fastprop.model] INFO: Elapsed time during training: 0:13:45.919466
+[08/18/2026 03:27:13 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1787036511/checkpoints/repetition-2-epoch=07-val_loss=0.00.ckpt
+[08/18/2026 03:27:21 PM fastprop.model] INFO: Displaying validation results for repetition 2:
+                                                             value
+validation_mse_scaled_loss                                0.803164
+validation_logS_scaled_loss                               0.691230
+validation_dlogSdT_scaled_loss                            0.111934
+validation_logS_within_0_7_percentage                     0.307832
+validation_logS_within_1_0_percentage                     0.440241
+validation_root_mean_squared_error_loss                   2.063179
+validation_mean_absolute_error_score                      1.528704
+validation_weighted_mean_absolute_percentage_error_score  0.298996
+validation_r2_score                                       0.358635
+[08/18/2026 03:27:21 PM fastprop.model] INFO: Displaying validation results for repetition 2:
+Empty DataFrame
+Columns: [value]
+Index: []
+[08/18/2026 03:27:21 PM __main__] INFO: Training model 3 of 4 (random_seed=3513)
+[08/18/2026 03:27:22 PM __main__] INFO: train: 66981 (90%) validation: 7614 (10%)
+[08/18/2026 03:27:22 PM __main__] INFO: [LNX-2] 划分已存: split_replicate2_seed3513.json  (train 903 溶质/66981 行, val 101 溶质/7614 行)
+[08/18/2026 03:27:27 PM __main__] WARNING: Masking 543 of 74595 gradients!
+[08/18/2026 03:27:27 PM __main__] INFO: 74052 of 74595 were positive!
+[08/18/2026 03:41:43 PM fastprop.model] INFO: Elapsed time during training: 0:14:14.602525
+[08/18/2026 03:41:43 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1787036511/checkpoints/repetition-3-epoch=09-val_loss=0.00.ckpt
+[08/18/2026 03:41:51 PM fastprop.model] INFO: Displaying validation results for repetition 3:
+                                                             value
+validation_mse_scaled_loss                                0.658692
+validation_logS_scaled_loss                               0.565520
+validation_dlogSdT_scaled_loss                            0.093172
+validation_logS_within_0_7_percentage                     0.390596
+validation_logS_within_1_0_percentage                     0.512477
+validation_root_mean_squared_error_loss                   1.885711
+validation_mean_absolute_error_score                      1.366816
+validation_weighted_mean_absolute_percentage_error_score  0.295960
+validation_r2_score                                       0.352057
+[08/18/2026 03:41:51 PM fastprop.model] INFO: Displaying validation results for repetition 3:
+Empty DataFrame
+Columns: [value]
+Index: []
+[08/18/2026 03:41:51 PM __main__] INFO: Training model 4 of 4 (random_seed=3514)
+[08/18/2026 03:41:52 PM __main__] INFO: train: 67298 (90%) validation: 7297 (10%)
+[08/18/2026 03:41:52 PM __main__] INFO: [LNX-2] 划分已存: split_replicate3_seed3514.json  (train 903 溶质/67298 行, val 101 溶质/7297 行)
+[08/18/2026 03:41:56 PM __main__] WARNING: Masking 543 of 74595 gradients!
+[08/18/2026 03:41:56 PM __main__] INFO: 74052 of 74595 were positive!
+[08/18/2026 04:05:32 PM fastprop.model] INFO: Elapsed time during training: 0:23:34.868315
+[08/18/2026 04:05:32 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/try_and_match/lnx/output/lnx_1787036511/checkpoints/repetition-4-epoch=34-val_loss=0.00.ckpt
+[08/18/2026 04:05:41 PM fastprop.model] INFO: Displaying validation results for repetition 4:
+                                                             value
+validation_mse_scaled_loss                                0.630420
+validation_logS_scaled_loss                               0.525564
+validation_dlogSdT_scaled_loss                            0.104857
+validation_logS_within_0_7_percentage                     0.319172
+validation_logS_within_1_0_percentage                     0.433740
+validation_root_mean_squared_error_loss                   1.818954
+validation_mean_absolute_error_score                      1.412582
+validation_weighted_mean_absolute_percentage_error_score  0.310251
+validation_r2_score                                       0.392199
+[08/18/2026 04:05:41 PM fastprop.model] INFO: Displaying validation results for repetition 4:
+Empty DataFrame
+Columns: [value]
+Index: []
+[08/18/2026 04:05:41 PM __main__] INFO: Validation results (4 replicates, ln units):
+                                                          count      mean       std       min       25%       50%       75%       max
+validation_mse_scaled_loss                                  4.0  0.694664  0.075855  0.630420  0.651624  0.672536  0.715576  0.803164
+validation_logS_scaled_loss                                 4.0  0.589571  0.071169  0.525564  0.555531  0.570745  0.604784  0.691230
+validation_dlogSdT_scaled_loss                              4.0  0.105093  0.008510  0.093172  0.101935  0.107634  0.110792  0.111934
+validation_logS_within_0_7_percentage                       4.0  0.330353  0.040686  0.303810  0.306827  0.313502  0.337028  0.390596
+validation_logS_within_1_0_percentage                       4.0  0.456277  0.037569  0.433740  0.437422  0.439445  0.458300  0.512477
+validation_root_mean_squared_error_loss                     4.0  1.909139  0.106529  1.818954  1.856272  1.877212  1.930078  2.063179
+validation_mean_absolute_error_score                        4.0  1.434191  0.068239  1.366816  1.401140  1.420623  1.453674  1.528704
+validation_weighted_mean_absolute_percentage_error_score    4.0  0.297793  0.009998  0.285966  0.293461  0.297478  0.301809  0.310251
+validation_r2_score                                         4.0  0.406653  0.080000  0.352057  0.356991  0.375417  0.425079  0.523720
+[08/18/2026 04:05:41 PM __main__] INFO: [done] 4 个 checkpoint + 4 个 split JSON 在 ../output/lnx_1787036511 —— 把该目录指给 test_lnx.py

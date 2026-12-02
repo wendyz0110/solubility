@@ -1,0 +1,5 @@
+dataset,n,rmse,mae,pearson_r,within_0.7,within_1.0,paper_rmse,paper_within_1.0,rmse_minus_paper,within_1.0_minus_paper
+Leeds (combined),1469,0.8921,0.6972,0.6064,0.5861,0.7502,0.95,0.738,-0.0579,0.0122
+Leeds - acetone,405,0.8302,0.6337,0.6206,0.6617,0.7951,,,,
+Leeds - benzene,425,0.9175,0.7214,0.5615,0.5459,0.7247,,,,
+Leeds - ethanol,639,0.9126,0.7213,0.5912,0.5649,0.7387,,,,

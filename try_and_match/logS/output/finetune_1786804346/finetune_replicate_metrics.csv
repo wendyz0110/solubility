@@ -1,0 +1,5 @@
+test_mse_scaled_loss,test_logS_scaled_loss,test_dlogSdT_scaled_loss,test_logS_within_0_7_percentage,test_logS_within_1_0_percentage,test_root_mean_squared_error_loss,test_mean_absolute_error_score,test_weighted_mean_absolute_percentage_error_score,test_r2_score,fold
+0.640874,0.532715,0.108159,0.706853,0.851551,0.809557,0.591343,0.345192,0.55767,0
+0.566874,0.447562,0.119312,0.686072,0.839646,0.749498,0.573026,0.358849,0.568372,1
+0.597452,0.492599,0.104853,0.661246,0.800219,0.783735,0.605319,0.326111,0.541571,2
+0.65219,0.560694,0.091496,0.676373,0.830342,0.839061,0.608836,0.382674,0.452584,3

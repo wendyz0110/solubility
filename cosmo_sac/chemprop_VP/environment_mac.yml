@@ -1,0 +1,30 @@
+name: chemprop_VP
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pytorch=1.12.1
+  - torchvision
+  - torchaudio
+  - "numpy<2"
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - rdkit
+  - tensorboardx
+  - pip
+  - pip:
+      - cloudpickle
+      - docstring-parser
+      - future
+      - hyperopt
+      - joblib
+      - mypy-extensions
+      - networkx
+      - py4j
+      - typed-argument-parser
+      - typing-inspect

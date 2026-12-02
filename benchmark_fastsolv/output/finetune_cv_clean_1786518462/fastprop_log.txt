@@ -1,0 +1,171 @@
+[08/12/2026 03:07:44 PM __main__] INFO: Loaded 88649 rows, 1212 solutes, 198 solvents.
+[08/12/2026 03:07:44 PM __main__] INFO: [splits] 读入 ../cv_splits_cleaned_solute_5fold_seed3511.json | split_type=solute seed=3511 n_rows=88649
+[08/12/2026 03:07:45 PM __main__] INFO: ===== [FT] Fold 1/5 | train=64122 val=6797 test=17730 =====
+[08/12/2026 03:07:49 PM __main__] INFO: [grad] mask阈值(|grad|<2.463, train 99.9%分位) | 置NaN 589/88649 (0.7%) | 保留的负梯度 239
+[08/12/2026 03:07:49 PM __main__] INFO: [FT-2] 从 ../output/pretrain_clean_30_1786516968/pretrain.ckpt 迁移 6 个权重张量；保留真实数据 scaler（跳过 8 个 scaler buffer）。
+[08/12/2026 03:16:40 PM fastprop.model] INFO: Elapsed time during training: 0:08:50.636029
+[08/12/2026 03:16:40 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/output/finetune_cv_1786518462/fold_0/checkpoints/repetition-1-epoch=00-val_loss=0.00.ckpt
+[08/12/2026 03:16:55 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.548770
+validation_logS_scaled_loss                               0.378213
+validation_dlogSdT_scaled_loss                            0.170558
+validation_logS_within_0_7_percentage                     0.408857
+validation_logS_within_1_0_percentage                     0.539503
+validation_root_mean_squared_error_loss                   1.657367
+validation_mean_absolute_error_score                      1.231157
+validation_weighted_mean_absolute_percentage_error_score  0.244389
+validation_r2_score                                       0.666803
+[08/12/2026 03:16:55 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.534619
+test_logS_scaled_loss                               0.396946
+test_dlogSdT_scaled_loss                            0.137673
+test_logS_within_0_7_percentage                     0.386689
+test_logS_within_1_0_percentage                     0.523012
+test_root_mean_squared_error_loss                   1.709574
+test_mean_absolute_error_score                      1.271201
+test_weighted_mean_absolute_percentage_error_score  0.265425
+test_r2_score                                       0.597167
+[08/12/2026 03:16:55 PM __main__] INFO: [FT fold 0] test metrics: {'test_mse_scaled_loss': 0.5346189737319946, 'test_logS_scaled_loss': 0.39694565534591675, 'test_dlogSdT_scaled_loss': 0.1376732736825943, 'test_logS_within_0_7_percentage': 0.3866892158985138, 'test_logS_within_1_0_percentage': 0.5230118632316589, 'test_root_mean_squared_error_loss': 1.7095739841461182, 'test_mean_absolute_error_score': 1.271201491355896, 'test_weighted_mean_absolute_percentage_error_score': 0.26542508602142334, 'test_r2_score': 0.5971670746803284, 'fold': 0}
+[08/12/2026 03:16:55 PM __main__] INFO: [FT fold 0] mean-guessing baseline RMSE = 2.7269
+[08/12/2026 03:16:56 PM __main__] INFO: [pred] 载入 best ckpt 用于预测: repetition-1-epoch=00-val_loss=0.00.ckpt
+[08/12/2026 03:16:57 PM __main__] INFO: [pred fold 0] dumped-RMSE 1.7147 vs metric 1.7096
+[08/12/2026 03:16:57 PM __main__] INFO: ===== [FT] Fold 2/5 | train=64141 val=6778 test=17730 =====
+[08/12/2026 03:17:01 PM __main__] INFO: [grad] mask阈值(|grad|<2.526, train 99.9%分位) | 置NaN 588/88649 (0.7%) | 保留的负梯度 239
+[08/12/2026 03:17:02 PM __main__] INFO: [FT-2] 从 ../output/pretrain_clean_30_1786516968/pretrain.ckpt 迁移 6 个权重张量；保留真实数据 scaler（跳过 8 个 scaler buffer）。
+[08/12/2026 03:26:35 PM fastprop.model] INFO: Elapsed time during training: 0:09:32.729303
+[08/12/2026 03:26:35 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/output/finetune_cv_1786518462/fold_1/checkpoints/repetition-1-epoch=03-val_loss=0.00.ckpt
+[08/12/2026 03:26:48 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.559077
+validation_logS_scaled_loss                               0.410666
+validation_dlogSdT_scaled_loss                            0.148411
+validation_logS_within_0_7_percentage                     0.385807
+validation_logS_within_1_0_percentage                     0.505754
+validation_root_mean_squared_error_loss                   1.737280
+validation_mean_absolute_error_score                      1.295349
+validation_weighted_mean_absolute_percentage_error_score  0.249271
+validation_r2_score                                       0.627615
+[08/12/2026 03:26:48 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.580235
+test_logS_scaled_loss                               0.420496
+test_dlogSdT_scaled_loss                            0.159739
+test_logS_within_0_7_percentage                     0.362606
+test_logS_within_1_0_percentage                     0.470784
+test_root_mean_squared_error_loss                   1.760757
+test_mean_absolute_error_score                      1.345630
+test_weighted_mean_absolute_percentage_error_score  0.280276
+test_r2_score                                       0.569709
+[08/12/2026 03:26:48 PM __main__] INFO: [FT fold 1] test metrics: {'test_mse_scaled_loss': 0.5802354216575623, 'test_logS_scaled_loss': 0.42049649357795715, 'test_dlogSdT_scaled_loss': 0.1597389429807663, 'test_logS_within_0_7_percentage': 0.3626057505607605, 'test_logS_within_1_0_percentage': 0.4707839787006378, 'test_root_mean_squared_error_loss': 1.7607568502426147, 'test_mean_absolute_error_score': 1.3456298112869263, 'test_weighted_mean_absolute_percentage_error_score': 0.2802756726741791, 'test_r2_score': 0.5697094202041626, 'fold': 1}
+[08/12/2026 03:26:48 PM __main__] INFO: [FT fold 1] mean-guessing baseline RMSE = 2.7239
+[08/12/2026 03:26:48 PM __main__] INFO: [pred] 载入 best ckpt 用于预测: repetition-1-epoch=03-val_loss=0.00.ckpt
+[08/12/2026 03:26:50 PM __main__] INFO: [pred fold 1] dumped-RMSE 1.7687 vs metric 1.7608
+[08/12/2026 03:26:50 PM __main__] INFO: ===== [FT] Fold 3/5 | train=64306 val=6613 test=17730 =====
+[08/12/2026 03:26:55 PM __main__] INFO: [grad] mask阈值(|grad|<1.858, train 99.9%分位) | 置NaN 624/88649 (0.7%) | 保留的负梯度 240
+[08/12/2026 03:26:55 PM __main__] INFO: [FT-2] 从 ../output/pretrain_clean_30_1786516968/pretrain.ckpt 迁移 6 个权重张量；保留真实数据 scaler（跳过 8 个 scaler buffer）。
+[08/12/2026 03:46:40 PM fastprop.model] INFO: Elapsed time during training: 0:19:44.896338
+[08/12/2026 03:46:40 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/output/finetune_cv_1786518462/fold_2/checkpoints/repetition-1-epoch=39-val_loss=0.00.ckpt
+[08/12/2026 03:46:56 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.488605
+validation_logS_scaled_loss                               0.337819
+validation_dlogSdT_scaled_loss                            0.150786
+validation_logS_within_0_7_percentage                     0.411613
+validation_logS_within_1_0_percentage                     0.565401
+validation_root_mean_squared_error_loss                   1.584938
+validation_mean_absolute_error_score                      1.177951
+validation_weighted_mean_absolute_percentage_error_score  0.239665
+validation_r2_score                                       0.645007
+[08/12/2026 03:46:56 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.586838
+test_logS_scaled_loss                               0.444147
+test_dlogSdT_scaled_loss                            0.142691
+test_logS_within_0_7_percentage                     0.403215
+test_logS_within_1_0_percentage                     0.529160
+test_root_mean_squared_error_loss                   1.806154
+test_mean_absolute_error_score                      1.286036
+test_weighted_mean_absolute_percentage_error_score  0.255531
+test_r2_score                                       0.574914
+[08/12/2026 03:46:56 PM __main__] INFO: [FT fold 2] test metrics: {'test_mse_scaled_loss': 0.5868375301361084, 'test_logS_scaled_loss': 0.4441465139389038, 'test_dlogSdT_scaled_loss': 0.1426909863948822, 'test_logS_within_0_7_percentage': 0.4032149016857147, 'test_logS_within_1_0_percentage': 0.5291596055030823, 'test_root_mean_squared_error_loss': 1.8061543703079224, 'test_mean_absolute_error_score': 1.2860355377197266, 'test_weighted_mean_absolute_percentage_error_score': 0.25553056597709656, 'test_r2_score': 0.5749139785766602, 'fold': 2}
+[08/12/2026 03:46:56 PM __main__] INFO: [FT fold 2] mean-guessing baseline RMSE = 2.8050
+[08/12/2026 03:46:56 PM __main__] INFO: [pred] 载入 best ckpt 用于预测: repetition-1-epoch=39-val_loss=0.00.ckpt
+[08/12/2026 03:46:59 PM __main__] INFO: [pred fold 2] dumped-RMSE 1.8175 vs metric 1.8062
+[08/12/2026 03:46:59 PM __main__] INFO: ===== [FT] Fold 4/5 | train=63634 val=7285 test=17730 =====
+[08/12/2026 03:47:03 PM __main__] INFO: [grad] mask阈值(|grad|<2.042, train 99.9%分位) | 置NaN 603/88649 (0.7%) | 保留的负梯度 239
+[08/12/2026 03:47:03 PM __main__] INFO: [FT-2] 从 ../output/pretrain_clean_30_1786516968/pretrain.ckpt 迁移 6 个权重张量；保留真实数据 scaler（跳过 8 个 scaler buffer）。
+[08/12/2026 04:02:11 PM fastprop.model] INFO: Elapsed time during training: 0:15:07.756528
+[08/12/2026 04:02:11 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/output/finetune_cv_1786518462/fold_3/checkpoints/repetition-1-epoch=23-val_loss=0.00.ckpt
+[08/12/2026 04:02:27 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.655909
+validation_logS_scaled_loss                               0.511745
+validation_dlogSdT_scaled_loss                            0.144164
+validation_logS_within_0_7_percentage                     0.294578
+validation_logS_within_1_0_percentage                     0.409746
+validation_root_mean_squared_error_loss                   1.962951
+validation_mean_absolute_error_score                      1.518938
+validation_weighted_mean_absolute_percentage_error_score  0.276608
+validation_r2_score                                       0.446771
+[08/12/2026 04:02:27 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.539482
+test_logS_scaled_loss                               0.394172
+test_dlogSdT_scaled_loss                            0.145310
+test_logS_within_0_7_percentage                     0.360237
+test_logS_within_1_0_percentage                     0.486858
+test_root_mean_squared_error_loss                   1.713616
+test_mean_absolute_error_score                      1.325820
+test_weighted_mean_absolute_percentage_error_score  0.275187
+test_r2_score                                       0.574814
+[08/12/2026 04:02:27 PM __main__] INFO: [FT fold 3] test metrics: {'test_mse_scaled_loss': 0.5394818186759949, 'test_logS_scaled_loss': 0.39417150616645813, 'test_dlogSdT_scaled_loss': 0.14531029760837555, 'test_logS_within_0_7_percentage': 0.36023688316345215, 'test_logS_within_1_0_percentage': 0.48685842752456665, 'test_root_mean_squared_error_loss': 1.713615894317627, 'test_mean_absolute_error_score': 1.325819969177246, 'test_weighted_mean_absolute_percentage_error_score': 0.2751874029636383, 'test_r2_score': 0.5748135447502136, 'fold': 3}
+[08/12/2026 04:02:27 PM __main__] INFO: [FT fold 3] mean-guessing baseline RMSE = 2.6989
+[08/12/2026 04:02:27 PM __main__] INFO: [pred] 载入 best ckpt 用于预测: repetition-1-epoch=23-val_loss=0.00.ckpt
+[08/12/2026 04:02:29 PM __main__] INFO: [pred fold 3] dumped-RMSE 1.7238 vs metric 1.7136
+[08/12/2026 04:02:29 PM __main__] INFO: ===== [FT] Fold 5/5 | train=64146 val=6774 test=17729 =====
+[08/12/2026 04:02:34 PM __main__] INFO: [grad] mask阈值(|grad|<2.182, train 99.9%分位) | 置NaN 597/88649 (0.7%) | 保留的负梯度 239
+[08/12/2026 04:02:35 PM __main__] INFO: [FT-2] 从 ../output/pretrain_clean_30_1786516968/pretrain.ckpt 迁移 6 个权重张量；保留真实数据 scaler（跳过 8 个 scaler buffer）。
+[08/12/2026 04:17:00 PM fastprop.model] INFO: Elapsed time during training: 0:14:25.302478
+[08/12/2026 04:17:00 PM fastprop.model] INFO: Reloading best model from checkpoint file: /Users/wendyzong/Desktop/solubility/benchmark_fastsolv/output/finetune_cv_1786518462/fold_4/checkpoints/repetition-1-epoch=18-val_loss=0.00.ckpt
+[08/12/2026 04:17:16 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                             value
+validation_mse_scaled_loss                                0.566686
+validation_logS_scaled_loss                               0.395362
+validation_dlogSdT_scaled_loss                            0.171324
+validation_logS_within_0_7_percentage                     0.346324
+validation_logS_within_1_0_percentage                     0.464718
+validation_root_mean_squared_error_loss                   1.714366
+validation_mean_absolute_error_score                      1.332881
+validation_weighted_mean_absolute_percentage_error_score  0.254329
+validation_r2_score                                       0.602282
+[08/12/2026 04:17:16 PM fastprop.model] INFO: Displaying validation results for repetition 1:
+                                                       value
+test_mse_scaled_loss                                0.563069
+test_logS_scaled_loss                               0.439142
+test_dlogSdT_scaled_loss                            0.123927
+test_logS_within_0_7_percentage                     0.369169
+test_logS_within_1_0_percentage                     0.510012
+test_root_mean_squared_error_loss                   1.799787
+test_mean_absolute_error_score                      1.321306
+test_weighted_mean_absolute_percentage_error_score  0.262998
+test_r2_score                                       0.537641
+[08/12/2026 04:17:16 PM __main__] INFO: [FT fold 4] test metrics: {'test_mse_scaled_loss': 0.5630694031715393, 'test_logS_scaled_loss': 0.439142107963562, 'test_dlogSdT_scaled_loss': 0.12392731755971909, 'test_logS_within_0_7_percentage': 0.369169145822525, 'test_logS_within_1_0_percentage': 0.5100118517875671, 'test_root_mean_squared_error_loss': 1.7997866868972778, 'test_mean_absolute_error_score': 1.3213059902191162, 'test_weighted_mean_absolute_percentage_error_score': 0.26299822330474854, 'test_r2_score': 0.5376413464546204, 'fold': 4}
+[08/12/2026 04:17:16 PM __main__] INFO: [FT fold 4] mean-guessing baseline RMSE = 2.7409
+[08/12/2026 04:17:16 PM __main__] INFO: [pred] 载入 best ckpt 用于预测: repetition-1-epoch=18-val_loss=0.00.ckpt
+[08/12/2026 04:17:18 PM __main__] INFO: [pred fold 4] dumped-RMSE 1.8080 vs metric 1.7998
+[08/12/2026 04:17:18 PM __main__] INFO: 
+===== [FT] CV summary (test folds) =====
+                                                        mean       std
+test_mse_scaled_loss                                0.560849  0.023456
+test_logS_scaled_loss                               0.418980  0.023147
+test_dlogSdT_scaled_loss                            0.141868  0.012955
+test_logS_within_0_7_percentage                     0.376383  0.018226
+test_logS_within_1_0_percentage                     0.503965  0.024636
+test_root_mean_squared_error_loss                   1.757978  0.045792
+test_mean_absolute_error_score                      1.309999  0.030525
+test_weighted_mean_absolute_percentage_error_score  0.267883  0.009867
+test_r2_score                                       0.570849  0.021383
+[08/12/2026 04:17:18 PM __main__] INFO: mean-guessing baseline RMSE: 2.7391 ± 0.0356
+[08/12/2026 04:17:18 PM __main__] INFO: [pred] 已保存 test_predictions.csv (88649 行)

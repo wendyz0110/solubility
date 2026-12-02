@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "cosmo-sac"
+version = "0.1.0"
+description = "'"
+authors = ["郝英荃 <haoyingquan@sinochem.com>"]
+readme = "README.md"
+packages = [{include = "cosmo_sac"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.15"
+matplotlib = "^3.10.9"
+pyscf = "2.13.1"
+rdkit = "^2026.3.1"
+pandas = "2.*"
+tqdm = "^4.67.3"
+torch = "^2.12.0"
+scikit-learn = "^1.9.0"
+scipy = "^1.17.1"
+hyperopt = "^0.2.7"
+typed-argument-parser = "^1.12.0"
+tensorboardx = "^2.6.5"
+chemprop-vp = {path = "chemprop_VP", develop = true}
+ipykernel = "^7.3.0"
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "supplemental"
+
+[[tool.poetry.source]]
+name = "aliyun"
+url = "https://mirrors.aliyun.com/pypi/simple/"
+priority = "primary"
+
+[[tool.poetry.source]]
+name = "ustc"
+url = "https://pypi.mirrors.ustc.edu.cn/simple/"
+priority = "supplemental"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

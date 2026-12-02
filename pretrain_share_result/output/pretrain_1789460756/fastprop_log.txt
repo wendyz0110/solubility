@@ -1,0 +1,53 @@
+[09/15/2026 08:25:56 AM __main__] INFO: [pretrain] 44 个分片
+[09/15/2026 08:25:56 AM __main__] INFO: [scaler] 第1趟：流式计算标准化统计量...
+[09/15/2026 08:26:04 AM __main__] INFO: [scaler]   分片 1/44
+[09/15/2026 08:26:10 AM __main__] INFO: [scaler]   分片 2/44
+[09/15/2026 08:26:17 AM __main__] INFO: [scaler]   分片 3/44
+[09/15/2026 08:26:24 AM __main__] INFO: [scaler]   分片 4/44
+[09/15/2026 08:26:30 AM __main__] INFO: [scaler]   分片 5/44
+[09/15/2026 08:26:37 AM __main__] INFO: [scaler]   分片 6/44
+[09/15/2026 08:26:43 AM __main__] INFO: [scaler]   分片 7/44
+[09/15/2026 08:26:50 AM __main__] INFO: [scaler]   分片 8/44
+[09/15/2026 08:26:56 AM __main__] INFO: [scaler]   分片 9/44
+[09/15/2026 08:27:03 AM __main__] INFO: [scaler]   分片 10/44
+[09/15/2026 08:27:09 AM __main__] INFO: [scaler]   分片 11/44
+[09/15/2026 08:27:16 AM __main__] INFO: [scaler]   分片 12/44
+[09/15/2026 08:27:22 AM __main__] INFO: [scaler]   分片 13/44
+[09/15/2026 08:27:29 AM __main__] INFO: [scaler]   分片 14/44
+[09/15/2026 08:27:35 AM __main__] INFO: [scaler]   分片 15/44
+[09/15/2026 08:27:41 AM __main__] INFO: [scaler]   分片 16/44
+[09/15/2026 08:27:48 AM __main__] INFO: [scaler]   分片 17/44
+[09/15/2026 08:27:54 AM __main__] INFO: [scaler]   分片 18/44
+[09/15/2026 08:28:00 AM __main__] INFO: [scaler]   分片 19/44
+[09/15/2026 08:28:07 AM __main__] INFO: [scaler]   分片 20/44
+[09/15/2026 08:28:13 AM __main__] INFO: [scaler]   分片 21/44
+[09/15/2026 08:28:19 AM __main__] INFO: [scaler]   分片 22/44
+[09/15/2026 08:28:26 AM __main__] INFO: [scaler]   分片 23/44
+[09/15/2026 08:28:33 AM __main__] INFO: [scaler]   分片 24/44
+[09/15/2026 08:28:39 AM __main__] INFO: [scaler]   分片 25/44
+[09/15/2026 08:28:45 AM __main__] INFO: [scaler]   分片 26/44
+[09/15/2026 08:28:52 AM __main__] INFO: [scaler]   分片 27/44
+[09/15/2026 08:28:58 AM __main__] INFO: [scaler]   分片 28/44
+[09/15/2026 08:29:04 AM __main__] INFO: [scaler]   分片 29/44
+[09/15/2026 08:29:11 AM __main__] INFO: [scaler]   分片 30/44
+[09/15/2026 08:29:17 AM __main__] INFO: [scaler]   分片 31/44
+[09/15/2026 08:29:24 AM __main__] INFO: [scaler]   分片 32/44
+[09/15/2026 08:29:30 AM __main__] INFO: [scaler]   分片 33/44
+[09/15/2026 08:29:36 AM __main__] INFO: [scaler]   分片 34/44
+[09/15/2026 08:29:43 AM __main__] INFO: [scaler]   分片 35/44
+[09/15/2026 08:29:49 AM __main__] INFO: [scaler]   分片 36/44
+[09/15/2026 08:29:55 AM __main__] INFO: [scaler]   分片 37/44
+[09/15/2026 08:30:01 AM __main__] INFO: [scaler]   分片 38/44
+[09/15/2026 08:30:08 AM __main__] INFO: [scaler]   分片 39/44
+[09/15/2026 08:30:14 AM __main__] INFO: [scaler]   分片 40/44
+[09/15/2026 08:30:20 AM __main__] INFO: [scaler]   分片 41/44
+[09/15/2026 08:30:26 AM __main__] INFO: [scaler]   分片 42/44
+[09/15/2026 08:30:33 AM __main__] INFO: [scaler]   分片 43/44
+[09/15/2026 08:30:36 AM __main__] INFO: [scaler]   分片 44/44
+[09/15/2026 08:30:36 AM __main__] INFO: [scaler] target mean=-2.3415 var=12.5343 | temp mean=355.5934 var=3605.1213
+[09/15/2026 09:20:36 PM __main__] INFO: [pretrain] 用时 12:50:00.078496
+[09/15/2026 09:20:36 PM __main__] INFO: [plot] -> pretrain_loss_curve.png
+[09/15/2026 09:20:36 PM __main__] INFO: [plot] -> output/pretrain_1789460756/pretrain_loss_curve.png
+[09/15/2026 09:20:37 PM __main__] INFO: [pretrain] 末尾 ckpt -> output/pretrain_1789460756/pretrain.ckpt
+[09/15/2026 09:20:37 PM __main__] INFO: [pretrain] 最低-loss ckpt (epoch -1, loss inf) -> output/pretrain_1789460756/pretrain_best.ckpt  ← finetune 用这个
+[09/15/2026 09:20:37 PM __main__] INFO: [pretrain] meta -> output/pretrain_1789460756/pretrain_meta.json

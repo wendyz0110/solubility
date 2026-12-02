@@ -1,0 +1,13 @@
+conda activate chemprop_VP
+
+python predict.py \
+    --checkpoint_dir saved_models/molecule_split/Wagner_mols \ 
+    --test_path data/sample_test.csv \
+    --preds_path data/output.csv \
+    --no_features_scaling \
+    --predict_only
+
+conda deactivate
+
+
+# 在这里改动 选择用molecule split / temperature split

@@ -1,0 +1,2 @@
+dataset,n,rmse,mae,pearson_r,within_0.7,within_1.0,paper_rmse,paper_within_1.0,rmse_minus_paper,within_1.0_minus_paper
+SolProp,4703,0.8423,0.6619,0.6452,0.6028,0.7476,0.83,0.781,0.0123,-0.0334

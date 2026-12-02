@@ -1,0 +1,8 @@
+[08/13/2026 12:17:51 PM __main__] INFO: [pretrain] Loaded 78083 virtual rows, 890 solutes, 179 solvents.
+[08/13/2026 12:17:56 PM __main__] INFO: [grad] 分组键=['solvent_smiles', 'solute_smiles'] | 曲线数 7698（单点 2）
+[08/13/2026 12:17:56 PM __main__] INFO: [grad] mask=none (仅单点组=NaN) | NaN 2/78083 (0.0%) | 负梯度 0
+[08/13/2026 12:31:45 PM __main__] INFO: [pretrain] 训练用时 0:13:48.579611
+[08/13/2026 12:31:45 PM __main__] INFO: [plot] loss 曲线已保存 -> pretrain_expanded_loss_curve.png
+[08/13/2026 12:31:45 PM __main__] INFO: [plot] loss 曲线已保存 -> ../output/pretrain_1786594670/pretrain_expanded_loss_curve.png
+[08/13/2026 12:31:46 PM __main__] INFO: [pretrain] checkpoint 已保存 -> ../output/pretrain_1786594670/pretrain.ckpt
+[08/13/2026 12:31:46 PM __main__] INFO: [pretrain] 元信息已保存 -> ../output/pretrain_1786594670/pretrain_meta.json

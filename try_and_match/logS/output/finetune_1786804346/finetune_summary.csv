@@ -1,0 +1,10 @@
+,mean,std
+test_mse_scaled_loss,0.614348,0.039475
+test_logS_scaled_loss,0.508393,0.04925
+test_dlogSdT_scaled_loss,0.105955,0.011453
+test_logS_within_0_7_percentage,0.682636,0.019105
+test_logS_within_1_0_percentage,0.830439,0.021937
+test_root_mean_squared_error_loss,0.795463,0.038078
+test_mean_absolute_error_score,0.594631,0.016265
+test_weighted_mean_absolute_percentage_error_score,0.353206,0.023795
+test_r2_score,0.53005,0.052805
